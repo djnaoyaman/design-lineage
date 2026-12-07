@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-07",
+  "scope": "浮世絵の補足資料。既存代表作品・Selected Worksには含めない。",
+  "images": [
+    {
+      "asset": "assets/edo-yokai/sekien-akaname.webp",
+      "original": "https://www.dl.ndl.go.jp/api/iiif/2553975/R0000014/2924,904,2120,2940/,900/0/default.jpg",
+      "source": "https://www.ndl.go.jp/imagebank/theme/sekienyokai",
+      "rights": "保護期間満了。NDLイメージバンクの案内に従い出典を表記。",
+      "terms": "https://www.ndl.go.jp/imagebank/about",
+      "record": "辰-23 / 2553975 / R0000014",
+      "process": "NDL掲載範囲の同一IIIF切り出し、900px。WebP変換のみ",
+      "originalSHA256": "a5cb3051e0d830d15f6518d79d9ece6edccc51ba719d577943144935afc163d6",
+      "displaySHA256": "8bd84b59bd14134f117536a321f7a1f28abfe72d6fc3a5a8ec7069668ae339de"
+    },
+    {
+      "asset": "assets/edo-yokai/hokusai-oiwa.webp",
+      "original": "https://www.mkg-hamburg.de/sites/default/files/styles/teaser/public/externals/b/3/b32a8e3f96e39b724cc3109fad887579.jpg.webp?itok=W2ZRJfaS",
+      "source": "https://www.mkg-hamburg.de/object/dc00118192",
+      "rights": "Public Domain Mark 1.0、個別ページで確認",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "record": "IE1900.36",
+      "process": "公式提供されたWebPをそのまま使用",
+      "originalSHA256": "909c9de97e06df343d3d027076f34af107d3c97b96ccc188aa316ab000903d76",
+      "displaySHA256": "909c9de97e06df343d3d027076f34af107d3c97b96ccc188aa316ab000903d76"
+    }
+  ],
+  "link_only": [
+    {
+      "title": "百物語化物屋敷の圖　林屋正蔵工夫の怪談",
+      "record": "A-10569-5468",
+      "source": "https://online.bunka.go.jp/db/heritages/detail/383677",
+      "reason": "所蔵情報と図版を照合したが、当該配信図版の再掲はせず作品ページへ案内。"
+    }
+  ]
+}
