@@ -17419,6 +17419,65 @@
       "original_image": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/archive/3/38/20170226184426%21Idia_mask_BM_Af1910_5-13_1.jpg"
       }
+    },
+    {
+      "id": "rodchenko-line-1921",
+      "entry": "Russian Avant-Garde feature",
+      "title": "無題（構成）",
+      "title_original": "Untitled (Construction)",
+      "year": "1921年10月",
+      "author": "アレクサンドル・ロトチェンコ",
+      "institution": "MOMus（コスタキス・コレクション）",
+      "accession": "MMA.CC53",
+      "medium": "紙に赤と青のパステル",
+      "source_page": "https://www.momus.gr/collections/0001248",
+      "work_source_page": "https://www.momus.gr/collections/0001248",
+      "image_url": "https://dam.momus.gr/files/original/28b9466eac30e2d7a748f6bd2538485b3e355650.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights_policy_url": "https://www.searchculture.gr/aggregator/edm/momus/000179-1248?language=en",
+      "reproduction_rights": "MOMus提供のこのデジタル資料をSearchCulture.grが個別にCC BY-SA 4.0と表示。",
+      "status": "adopted_local_image",
+      "checked_at": "2026-12-10T07:05:42+09:00",
+      "credit": "アレクサンドル・ロトチェンコ《無題（構成）》、1921年10月。MOMus・コスタキス・コレクション、MMA.CC53。",
+      "local_file": "assets/russian-avant-garde/rodchenko-mma-cc53.webp",
+      "width": 1100,
+      "height": 1679,
+      "local_bytes": 448956,
+      "sha256": "59a9c78eafdf7016a93862087d5f5ddeca334773556cc86c0ee7a905db776aeb",
+      "source_image_sha256": "bb644076142b0a3c2d0412071f482cfbd0627645eca5a60059eebd01220b9402",
+      "alt": "生成りの紙に、太い青の線で組んだ枠が斜めに重なる。枠のあいだに赤と青の細い線が走る。",
+      "visual_notes": [
+        {
+          "title": "枠の重なりと紙の地",
+          "text": "太い青の線を一本選び、どこで別の枠に隠れたように見えるか探してみましょう。次は細い線へ。青の帯に囲まれているのに、紙の地が残るところが見えてきます。"
+        }
+      ],
+      "presentation": {
+        "page": "entries/russian-avant-garde.html",
+        "anchor": "rodchenko-line-1921"
+      },
+      "display_derivatives": {
+        "method": "MOMus提供画像。全体を縮小しWebPに変換。切り抜き・色補正なし。配信用画像もCC BY-SA 4.0。",
+        "variants": [
+          {
+            "local_file": "assets/russian-avant-garde/rodchenko-mma-cc53.webp",
+            "width": 1100,
+            "height": 1679,
+            "bytes": 448956,
+            "sha256": "59a9c78eafdf7016a93862087d5f5ddeca334773556cc86c0ee7a905db776aeb",
+            "format": "image/webp"
+          },
+          {
+            "local_file": "assets/russian-avant-garde/rodchenko-mma-cc53-small.webp",
+            "width": 520,
+            "height": 794,
+            "bytes": 82676,
+            "sha256": "16cd0390bc2113fddb6e155e5dbcf5a909e2040b7c4427768a70a7024dfadfc4",
+            "format": "image/webp"
+          }
+        ]
+      }
     }
   ],
   "note": "Actual locally acquired image bytes, individually reviewed rights. One image does not complete any representative set."
