@@ -8024,6 +8024,116 @@
       }
     },
     {
+      "id": "prb-met-221485",
+      "entry": "The Pre-Raphaelites and the Decorative Arts",
+      "title": "鳥",
+      "title_original": "Bird",
+      "year": "1878年（図案登録）",
+      "author": "ウィリアム・モリス（図案）、モリス商会（制作）",
+      "institution": "メトロポリタン美術館",
+      "accession": "23.163.15",
+      "medium": "毛（二重織）",
+      "source_page": "https://www.metmuseum.org/art/collection/search/221485",
+      "work_source_page": "https://www.metmuseum.org/art/collection/search/221485",
+      "image_url": "https://images.metmuseum.org/CRDImages/es/original/DP319440.jpg",
+      "license": "CC0 1.0（The Met Open Access）",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rights_policy_url": "https://www.metmuseum.org/policies/image-resources",
+      "status": "adopted_local_image",
+      "checked_at": "2026-12-09T19:01:22+09:00",
+      "credit": "The Metropolitan Museum of Art, Purchase, Edward C. Moore Jr. Gift, 1923 (23.163.15).",
+      "local_file": "assets/pre-raphaelites/prb-met-221485.webp",
+      "width": 1300,
+      "height": 2092,
+      "local_bytes": 694684,
+      "sha256": "d0aa039a98d4b16cd0c05e10735b728133e5e0d9dea5737d44a5199fc04133fa",
+      "source_image_sha256": "ad5f50a4c0f10a00837feb0142674a8cc30b993246b9bd857fd55052d5ed2f01",
+      "alt": "濃い青の毛織物。向かい合う明るい色の鳥と、翼を広げたように見える鳥の列が、草花の間で交互に並ぶ。",
+      "viewing_point": "向かい合う鳥の間にできる小さな隙間を見つけたら、横へ、次は下へ。二羽組が向かい合う段と、翼を上げたように見える段が交互に続き、布の端まで目を運びます。",
+      "visual_notes": [
+        {
+          "title": "見る手がかり",
+          "text": "向かい合う鳥の間にできる小さな隙間を見つけたら、横へ、次は下へ。二羽組が向かい合う段と、翼を上げたように見える段が交互に続き、布の端まで目を運びます。"
+        }
+      ],
+      "display_derivatives": {
+        "method": "所蔵館の画像全体を維持し、WebPに縮小。色補正・切り抜きなし。",
+        "variants": [
+          {
+            "local_file": "assets/pre-raphaelites/prb-met-221485.webp",
+            "width": 1300,
+            "height": 2092,
+            "bytes": 694684,
+            "sha256": "d0aa039a98d4b16cd0c05e10735b728133e5e0d9dea5737d44a5199fc04133fa",
+            "format": "image/webp"
+          },
+          {
+            "local_file": "assets/pre-raphaelites/prb-met-221485-small.webp",
+            "width": 460,
+            "height": 740,
+            "bytes": 96590,
+            "sha256": "9020f9a75a2d22fe9652afb6c8decc6845460e95b084110ef3bc1c5b83de5ace",
+            "format": "image/webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prb-met-760427",
+      "entry": "The Pre-Raphaelites and the Decorative Arts",
+      "title": "葉のついたつると五つの桃色の花",
+      "title_original": "Five pink flowers with foliated tendrils",
+      "year": "19世紀第4四半期",
+      "author": "モリス商会（制作）",
+      "institution": "メトロポリタン美術館",
+      "accession": "2021.7.4",
+      "medium": "麻布に絹糸の刺繍",
+      "source_page": "https://www.metmuseum.org/art/collection/search/760427",
+      "work_source_page": "https://www.metmuseum.org/art/collection/search/760427",
+      "image_url": "https://images.metmuseum.org/CRDImages/es/original/DP-24388-019.jpg",
+      "license": "CC0 1.0（The Met Open Access）",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rights_policy_url": "https://www.metmuseum.org/policies/image-resources",
+      "status": "adopted_local_image",
+      "checked_at": "2026-12-09T19:01:22+09:00",
+      "credit": "The Metropolitan Museum of Art, Gift of Jacqueline Loewe Fowler, 2020 (2021.7.4).",
+      "local_file": "assets/pre-raphaelites/prb-met-760427.webp",
+      "width": 1850,
+      "height": 330,
+      "local_bytes": 221334,
+      "sha256": "e84a6b06cd456e97722d0cb3b1b9e3b6b0c23cb16c084045911a9e245e976d67",
+      "source_image_sha256": "44aeb13a82429bed0df68e442278d13bf4d16cf2fe46dfb566291121ae19f0c4",
+      "alt": "青緑の細長い布に、桃色の花五つと淡い花。黄褐色のつるが花を囲んで横に続く。",
+      "viewing_point": "桃色の花を左から五つ数えてみましょう。その間の淡い花を通り、つるが大きな輪をつくりながら右へ続きます。",
+      "visual_notes": [
+        {
+          "title": "見る手がかり",
+          "text": "桃色の花を左から五つ数えてみましょう。その間の淡い花を通り、つるが大きな輪をつくりながら右へ続きます。"
+        }
+      ],
+      "display_derivatives": {
+        "method": "所蔵館の画像全体を維持し、WebPに縮小。色補正・切り抜きなし。",
+        "variants": [
+          {
+            "local_file": "assets/pre-raphaelites/prb-met-760427.webp",
+            "width": 1850,
+            "height": 330,
+            "bytes": 221334,
+            "sha256": "e84a6b06cd456e97722d0cb3b1b9e3b6b0c23cb16c084045911a9e245e976d67",
+            "format": "image/webp"
+          },
+          {
+            "local_file": "assets/pre-raphaelites/prb-met-760427-small.webp",
+            "width": 560,
+            "height": 100,
+            "bytes": 17506,
+            "sha256": "1359f522cc0afaab3ed4fcd36163f7d56b79ee779525cecfc68738d589567a57",
+            "format": "image/webp"
+          }
+        ]
+      }
+    },
+    {
       "id": "prb-may-honeysuckle",
       "entry": "The Pre-Raphaelites and the Decorative Arts",
       "title": "スイカズラ",
