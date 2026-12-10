@@ -42,18 +42,42 @@ const articles=await check.locator('.works-article[href^="entries/"]').evaluateA
 assert.deepEqual(articles,c.sort(entries).map(e=>e.slug));
 await check.goto(base+'entries/pre-raphaelites.html#actual-works');
 const plates=check.locator('.plate:visible');
+const expectedPlateCount=59;
+// A catalogue range is compatible with several positions. Do not assign it a precise year.
+function plateBounds(text) {
+  if (/制作年未詳/.test(text)) return [Infinity,Infinity];
+  if (text==='19世紀第4四半期') return [1876,1900];
+  const dated=text.match(/^\s*(\d{4})/);
+  assert(dated,'Unrecognised catalogue date: '+text);
+  const start=Number(dated[1]);
+  return [start,start]; // Dated ranges continue to sort by their stated start year.
+}
+function checkPlateOrder(labels) {
+  let floor=-Infinity;
+  for(const label of labels){
+    const [start,end]=plateBounds(label);
+    floor=Math.max(floor,start);
+    assert(floor<=end,'Out of chronological order: '+label+' (previous floor '+floor+')');
+  }
+}
 async function checkPlates(count) {
   await check.waitForFunction(expected=>document.querySelectorAll('.plate:not([hidden])').length===expected,count);
   assert.equal(await plates.count(),count);
-  checkOrder((await plates.locator('.plate-meta').allTextContents()).map(label=>label.split(' · ').at(-1)));
+  checkPlateOrder((await plates.locator('.plate-meta').allTextContents()).map(label=>label.split(' · ').at(-1)));
 }
-await checkPlates(57);
+await checkPlates(expectedPlateCount);
+assert.equal(await check.locator('#prb-met-221485:visible').count(),1);
+assert.equal(await check.locator('#prb-met-760427:visible').count(),1);
+await check.goto(base+'entries/pre-raphaelites.html#plate-workshop');
+await checkPlates(11);
+await check.locator('.plate-group-info:target a[href="#actual-works"]').click();
+await checkPlates(expectedPlateCount);
 await check.locator('nav a[href="#plate-millais"]').click();
 await checkPlates(8);
 await check.goto(base+'entries/pre-raphaelites.html#plate-waterhouse');
 await checkPlates(9);
 await check.locator('.plate-group-info:target a[href="#actual-works"]').click();
-await checkPlates(57);
+await checkPlates(expectedPlateCount);
 await check.goBack();
 await checkPlates(9);
 await check.close();
