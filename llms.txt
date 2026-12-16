@@ -9,6 +9,7 @@
 - AAGAの試作は実在する作品の写真とは区別します。
 
 ## 公開ページ
+- [中島英樹 / Hideki Nakajima](https://djnaoyaman.github.io/design-lineage/entries/hideki-nakajima.html)　1990–2021年の作品と制作例31件、実作品図版9点。雑誌『Cut』、坂本龍一・中村一義のジャケット、ポスター、書籍、本人の対談と年譜。
 - [ラファエル前派と装飾芸術](https://djnaoyaman.github.io/design-lineage/entries/pre-raphaelites.html)　57点の作品図録。絵画・家具・ステンドグラス・書物を見比べる。
 - [トップ](https://djnaoyaman.github.io/design-lineage/)
 - [年代から見る](https://djnaoyaman.github.io/design-lineage/timeline.html)

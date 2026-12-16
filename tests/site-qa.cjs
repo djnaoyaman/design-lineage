@@ -116,6 +116,27 @@ for(const width of [320,390,1280]){
    await page.evaluate(()=>document.documentElement.style.zoom='1');
   }
   if(slug==='hideki-nakajima'){
+   const nakajima=entries.find(entry=>entry.slug===slug);
+   const works=page.locator('.hn-index a');
+   assert.equal(await works.count(),nakajima.representatives.length);
+   assert(await works.evaluateAll(links=>new Set(links.map(a=>a.hash)).size===links.length && links.every(a=>document.getElementById(a.hash.slice(1)))));
+   const modal=page.locator('#hn-compare');
+   await page.locator('[data-pair="3,4"]').click();
+   assert(await modal.isVisible());
+   assert.equal(await modal.locator('img:visible').count(),2);
+   await modal.locator('[data-mode="1"]').click();
+   assert.equal(await modal.locator('img:visible').count(),1);
+   await modal.locator('select').last().selectOption('5');
+   assert((await modal.locator('img:visible').getAttribute('src')).endsWith('cut-logotype.jpg'));
+   await modal.locator('[data-mode="both"]').click();
+   assert(await modal.evaluate(d=>d.scrollWidth<=d.clientWidth+1));
+   await page.keyboard.press('Escape');
+   assert(!await modal.isVisible());
+   const book=page.locator('[data-book]');
+   for(const step of [1,2,3,0]){
+    await book.locator('button').click();
+    assert.equal(await book.getAttribute('data-book'),String(step));
+   }
    const profile=page.locator('#article-artists .artist-record');assert.equal(await profile.count(),1);
    await profile.locator('summary').click();assert(await profile.getAttribute('open')!==null);
    assert((await profile.locator('summary').textContent()).includes('1961年生まれ／2022年没'));

@@ -3368,24 +3368,34 @@
       "name_original": "Hideki Nakajima",
       "birth_year": 1961,
       "death_year": 2022,
-      "short_bio": "雑誌、本、音楽のジャケットなどを手がけた日本のグラフィックデザイナー。ロッキング・オンなどで仕事をした後、1995年に中島デザインを設立しました。文字の形や紙の質感を生かし、読むことと見ることを結びつけました。",
+      "short_bio": "1961年8月30日、埼玉県生まれ。清水正己デザイン事務所、ロッキング・オンを経て、1995年7月に中島デザインを設立。雑誌『Cut』、坂本龍一のCDや楽譜集、講談社現代新書などを手がけたグラフィックデザイナー、アートディレクター。2022年2月3日、60歳で逝去。",
       "chapter_relationships": [
         {
           "chapter_id": "hideki-nakajima",
           "role": "この人物項目の主題",
-          "description": "この項目では、雑誌の仕事と、展覧会のためにつくったポスターや作品集を見比べます。"
+          "description": "レコードをきっかけにデザインの道へ進み、雑誌、音楽、出版のあいだで仕事を重ねた。2006年には銀座で、家庭用ファクスから活版印刷までを使った作品を一堂に展示した。"
         }
       ],
       "representative_works": [
         {
-          "id": "nakajima-seven-2005",
-          "title_ja": "セブン・エキシビションのポスター",
-          "title_original": "SEVEN EXHIBITION",
-          "date_label": "2005年",
-          "work_type": "展覧会ポスター",
-          "institution": "東京タイプディレクターズクラブ",
-          "source_url": "https://tokyotypedirectorsclub.org/award/2006_grandprix/",
-          "note": "香港の展覧会のためのポスター。2006年は東京TDCグランプリの受賞年で、制作年とは異なります。"
+          "id": "nakajima-cut",
+          "title_ja": "雑誌『Cut』の誌面デザイン",
+          "title_original": "雑誌『Cut』の誌面デザイン",
+          "date_label": "1990–2018年",
+          "work_type": "雑誌",
+          "institution": "中島デザイン",
+          "source_url": "https://www.nkjm-d.com/archive/cut-no-18-cover/",
+          "note": "表紙の次の一枚まで。"
+        },
+        {
+          "id": "nakajima-king",
+          "title_ja": "中村一義『金字塔』",
+          "title_original": "中村一義『金字塔』",
+          "date_label": "1997年",
+          "work_type": "アルバムジャケット",
+          "institution": "中島デザイン",
+          "source_url": "https://www.nkjm-d.com/archive/kazuyoshi-nakamura-kin-ji-to/",
+          "note": "空を背に、一本だけ。"
         },
         {
           "id": "nakajima-sn-2002",
@@ -3398,6 +3408,36 @@
           "note": "坂本龍一との共同制作として刊行された本です。"
         },
         {
+          "id": "nakajima-slash04",
+          "title_ja": "坂本龍一『/04』",
+          "title_original": "坂本龍一『/04』",
+          "date_label": "2004年",
+          "work_type": "CDジャケット",
+          "institution": "ワーナーミュージック・ジャパン",
+          "source_url": "https://wmg.jp/sakamoto-ryuichi/discography/3044",
+          "note": "写真を変換したら、縞が出た。"
+        },
+        {
+          "id": "nakajima-sh",
+          "title_ja": "講談社現代新書　装丁リニューアル",
+          "title_original": "講談社現代新書　装丁リニューアル",
+          "date_label": "2004年以降",
+          "work_type": "シリーズ装丁",
+          "institution": "中島デザイン",
+          "source_url": "https://www.nkjm-d.com/archive/kodansha-gendai-shinsho-renewal-from-1738-issue-until-present/",
+          "note": "白い一冊を、書棚で見つける。"
+        },
+        {
+          "id": "nakajima-seven-2005",
+          "title_ja": "セブン・エキシビションのポスター",
+          "title_original": "SEVEN EXHIBITION",
+          "date_label": "2005年",
+          "work_type": "展覧会ポスター",
+          "institution": "東京タイプディレクターズクラブ",
+          "source_url": "https://tokyotypedirectorsclub.org/award/2006_grandprix/",
+          "note": "香港の展覧会のためのポスター。2006年は東京TDCグランプリの受賞年で、制作年とは異なります。"
+        },
+        {
           "id": "nakajima-clear-fog-2006",
           "title_ja": "クリア・イン・ザ・フォグ",
           "title_original": "CLEAR in the FOG",
@@ -3406,6 +3446,16 @@
           "institution": "中島デザイン",
           "source_url": "https://www.nkjm-d.com/jp/about_us.html",
           "note": "2006年刊。翌年の『CLEAR in the FOG 2』とは別の本です。"
+        },
+        {
+          "id": "nakajima-made",
+          "title_ja": "HIDEKI NAKAJIMA: MADE in JAPAN",
+          "title_original": "HIDEKI NAKAJIMA: MADE in JAPAN",
+          "date_label": "2021年",
+          "work_type": "作品集",
+          "institution": "中島デザイン",
+          "source_url": "https://nkjm5430.stores.jp/items/607d10eb1e746b6dcaddba02",
+          "note": "自分の仕事を、もう一度編集する。"
         }
       ],
       "sources": [
@@ -3414,24 +3464,73 @@
           "institution": "中島デザイン",
           "title": "中島英樹 略歴",
           "url": "https://www.nkjm-d.com/jp/about_us.html",
-          "verified_at": "2026-11-02"
+          "verified_at": "2026-12-17"
         },
         {
           "id": "ddd-nakajima",
           "institution": "DNP文化振興財団・dddデータベース",
           "title": "中島 英樹",
           "url": "https://www.ddddb.online/ja/people/hideki-nakajima/",
-          "verified_at": "2026-11-02"
+          "verified_at": "2026-12-17"
         },
         {
           "id": "tdc-seven",
           "institution": "東京タイプディレクターズクラブ",
           "title": "SEVEN EXHIBITION（2006年グランプリ）",
           "url": "https://tokyotypedirectorsclub.org/award/2006_grandprix/",
-          "verified_at": "2026-11-02"
+          "verified_at": "2026-12-17"
+        },
+        {
+          "id": "hn-jw",
+          "institution": "J-WAVE「RADIO SAKAMOTO」2004年12月26日放送分",
+          "title": "J-WAVE「RADIO SAKAMOTO」2004年12月26日放送分",
+          "url": "https://www.j-wave.co.jp/original/radiosakamoto/program/041226.htm",
+          "verified_at": "2026-12-17"
+        },
+        {
+          "id": "shu-nakajima",
+          "institution": "Sheffield Hallam University 展覧会記録",
+          "title": "Sheffield Hallam University 展覧会記録",
+          "url": "https://gallery.shu.ac.uk/event/hideki-nakajima/",
+          "verified_at": "2026-12-17"
+        },
+        {
+          "id": "hn-rit",
+          "institution": "リットーミュージック",
+          "title": "リットーミュージック｜公式楽譜集の復刻",
+          "url": "https://www.rittor-music.co.jp/news/detail/19603/",
+          "verified_at": "2026-12-17"
+        },
+        {
+          "id": "hn-cinra",
+          "institution": "CINRA",
+          "title": "CINRA｜中村一義が語る写真家・佐内正史との制作",
+          "url": "https://www.cinra.net/article/report-201706-nakamurakazuyoshi?page=2",
+          "verified_at": "2026-12-17"
+        },
+        {
+          "id": "dnp-clear",
+          "institution": "大日本印刷「秀英体のコネタ」第20回",
+          "title": "大日本印刷「秀英体のコネタ」第20回",
+          "url": "https://archives.ichigaya-letterpress.jp/contents/shueitai/koneta/koneta_061221.html",
+          "verified_at": "2026-12-17"
+        },
+        {
+          "id": "hn-madebook",
+          "institution": "中島デザイン",
+          "title": "中島デザイン｜MADE in JAPAN の書誌と制作スタッフ",
+          "url": "https://nkjm5430.stores.jp/items/607d10eb1e746b6dcaddba02",
+          "verified_at": "2026-12-17"
+        },
+        {
+          "id": "hn-museum",
+          "institution": "九州産業大学美術館",
+          "title": "九州産業大学美術館｜2025年の展覧会",
+          "url": "https://www.kyusan-u.ac.jp/ksumuseum/past/2025/",
+          "verified_at": "2026-12-17"
         }
       ],
-      "verified_at": "2026-11-02"
+      "verified_at": "2026-12-17"
     },
     {
       "id": "max-klinger",
