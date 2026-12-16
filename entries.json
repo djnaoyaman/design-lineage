@@ -21615,23 +21615,23 @@
     "title_ja": "中島英樹",
     "slug": "hideki-nakajima",
     "type": "人物・グラフィックデザイナー",
-    "period": "主な紹介対象：1990年代–2010年代（生没年1961–2022とは区別）",
+    "period": "1990–2021年の仕事（生没年 1961–2022）",
     "region": "日本",
-    "summary": "中島英樹は、雑誌や本、音楽のジャケットをつくった日本のデザイナーです。 文字を読むためだけでなく、形として見せることも大切にしました。 白の中にある色の違い、紙に開いた穴、文字の重なり。 ぱっと見たときと、よく見たときで、発見が変わるのが面白いところです。",
-    "context": "ピーター・サヴィルが手がけたレコードのジャケットとの出会いが、デザインの道に進むきっかけになりました。雑誌、本、音楽に関わる仕事で、文字の見せ方と紙の加工を試しています。ここでの「実験」は、いつもの読みやすさだけでなく、意外な形や紙の感触も試すことです。",
+    "summary": "中島英樹は『Cut』の誌面、坂本龍一のジャケット、講談社現代新書の装丁を手がけたグラフィックデザイナーです。白い紙を九種類並べたり、同じポスターに一枚ずつ異なる位置で穴を開けたりしました。",
+    "context": "ピーター・サヴィルのレコードジャケットをきっかけに、イラストレーター志望からデザインの道へ。清水正己デザイン事務所、ロッキング・オンを経て、1995年に中島デザインを設立しました。",
     "recognition": {
-      "color": "《Unfinished #3-1》では、白や灰色の小さな差と、黄色い面の関係を見ます。これは掲載画像の観察で、全作品が同じ配色ではありません。",
-      "type": "タイポグラフィとは、文字の形・大きさ・並べ方で伝える工夫です。中島の仕事では、読むための文字と、目で見る形の両方に注目します。",
-      "form": "《SEVEN EXHIBITION》では紙に穴を開けました。書籍『CLEAR in the FOG』は、表紙の四角い穴に別の小冊子を収められます。写真だけで紙の触り心地まで分かったとはしません。",
-      "composition": "空いた所、文字の重なり、色の面の位置を見比べます。整った線を使う場合も、その人が特定の学校や運動に所属した証拠にはなりません。"
+      "color": "《Unfinished》では、よく似た色を何版も刷り重ねています。翌年の竹尾ペーパーショウでは九種類の白い紙を一つの作品に使いました。",
+      "type": "『Cut』の u の内側には深く細い白、『DUNE』の U には広く浅い白。文字の内側に残る形に、二誌の違いが表れます。",
+      "form": "『CLEAR in the FOG』の表紙の穴には、『アイデア』320号から切り抜いて綴じた小冊子が収まります。",
+      "composition": "坂本龍一の『/04』と『/05』では、小さな赤い文字の位置をほぼ揃えたまま、線の向きが縦から横へ替わります。"
     },
-    "comparison": "ピーター・サヴィルからの進路への影響と、坂本龍一との共同制作は、別の関係です。スイス・スタイルやグリッドとの見た目の比較はできますが、直接の師弟関係や影響が確認できたとはしません。",
-    "modern": "雑誌や音楽の仕事と、展覧会で見せる作品が行き来しています。画面で見るときも、元は紙の大きさ、手ざわり、ページの重なりを使う作品があることを忘れないようにしましょう。",
-    "checked_at": "2026-11-02",
+    "comparison": "『Cut』では号ごとに誌面の表情が変わります。写真集『In-between』では巻ごとに色も書体も選び直しました。シリーズを一つに見せるために、どこを揃え、どこを変えたのかが見どころです。",
+    "modern": "同じ『Closer』でも、手元のLPとCDでは書体が違う。中島がラジオで指摘した小さな差は、紙の作品をスマートフォンで見るときにもついて回ります。",
+    "checked_at": "2026-12-17",
     "publication_status": "published_person_entry",
-    "status": "人物紹介・実作品画像9点 / ほか4作品は出典リンクで紹介",
+    "status": "人物紹介・作品と制作例31件／実作品図版9点",
     "image_count_acquired": 9,
-    "representative_count": 13,
+    "representative_count": 31,
     "sources": [
       {
         "id": "nakajima-profile",
@@ -21673,7 +21673,7 @@
         "id": "tdc-clear",
         "institution": "東京TDC：本人によるCLEAR in the FOG解説",
         "url": "https://tokyotypedirectorsclub.org/award/2008_tdc_02/",
-        "supports": "書物の文字と素材・切り抜き。2008は受賞年"
+        "supports": "本人による展覧会と作品集の制作解説、印刷技法、2008年東京TDC賞"
       },
       {
         "id": "ggg-clear",
@@ -21683,9 +21683,9 @@
       },
       {
         "id": "dnp-clear",
-        "institution": "DNP印刷担当者の制作解説",
+        "institution": "大日本印刷「秀英体のコネタ」第20回",
         "url": "https://archives.ichigaya-letterpress.jp/contents/shueitai/koneta/koneta_061221.html",
-        "supports": "薄い色の重ね刷り、表紙の窓、印刷と加工"
+        "supports": "会場写真、印刷と紙の加工、書体、作品集と小冊子の構造"
       },
       {
         "id": "shu-nakajima",
@@ -21740,6 +21740,228 @@
         "institution": "NAKAJIMA DESIGN：A.S.A.B. / Logotype",
         "url": "https://www.nkjm-d.com/archive/a-s-a-b-logotype/",
         "supports": "作品の名称と公式画像。公式Web掲載2020年。制作年は未確認。画像ファイル名から制作年を推定しない。"
+      },
+      {
+        "id": "hn-jw",
+        "institution": "J-WAVE「RADIO SAKAMOTO」2004年12月26日放送分",
+        "url": "https://www.j-wave.co.jp/original/radiosakamoto/program/041226.htm",
+        "supports": "坂本龍一『/04』／二人の対談"
+      },
+      {
+        "id": "hn-moma",
+        "institution": "MoMA｜Joy Division, Closer（1980）",
+        "url": "https://www.moma.org/collection/works/189342",
+        "supports": "『Closer』のジャケット、作品の来歴とデザインの系譜"
+      },
+      {
+        "id": "hn-fact",
+        "institution": "Cerysmatic Factory｜FACT 25 の制作クレジット",
+        "url": "https://factoryrecords.org/cerysmatic/fact25.html",
+        "supports": "『Closer』のジャケット、作品の来歴とデザインの系譜"
+      },
+      {
+        "id": "hn-cut18",
+        "institution": "中島デザイン｜Cut 第18号表紙",
+        "url": "https://www.nkjm-d.com/archive/cut-no-18-cover/",
+        "supports": "雑誌『Cut』の誌面デザイン／第18号の表紙"
+      },
+      {
+        "id": "hn-cut23",
+        "institution": "中島デザイン｜Cut 第23号表紙",
+        "url": "https://www.nkjm-d.com/archive/cut-no-23-cover/",
+        "supports": "雑誌『Cut』の誌面デザイン／第23号の表紙"
+      },
+      {
+        "id": "hn-cut99",
+        "institution": "中島デザイン｜Cut 第99号",
+        "url": "https://www.nkjm-d.com/archive/cut-no-99/",
+        "supports": "雑誌『Cut』の誌面デザイン／第99号"
+      },
+      {
+        "id": "hn-font",
+        "institution": "中島デザイン｜書体見本",
+        "url": "https://www.nkjm-d.com/archive/category/works/font/",
+        "supports": "ナカジマフォント／事務所の書体見本7点"
+      },
+      {
+        "id": "hn-n",
+        "institution": "中島デザイン｜ネスカフェ N",
+        "url": "https://www.nkjm-d.com/archive/nescafe-n-logotype/",
+        "supports": "ネスカフェ N／ロゴの平面図"
+      },
+      {
+        "id": "hn-cans",
+        "institution": "中島デザイン｜竹尾ペーパーショウ出品作",
+        "url": "https://www.nkjm-d.com/archive/takeo-paper-show-2001-i-am-working-hideki-nakajima-%C3%97-ryuichi-sakamoto/",
+        "supports": "竹尾ペーパーショウ「白い紙」出品作／二人の出品作"
+      },
+      {
+        "id": "hn-take",
+        "institution": "竹尾｜2001年「白い紙」",
+        "url": "https://takeopaper.com/finder/tps/2001/",
+        "supports": "竹尾ペーパーショウ「白い紙」出品作／竹尾の展覧会記録"
+      },
+      {
+        "id": "hn-sn",
+        "institution": "中島デザイン｜Ryuichi Sakamoto + Hideki Nakajima / SN",
+        "url": "https://www.nkjm-d.com/archive/ryuichi-sakamoto-hideki-nakajima-sn/",
+        "supports": "S/N／S/Nの関連図版"
+      },
+      {
+        "id": "hn-graf",
+        "institution": "log｜後藤繁雄と code の仮設オフィス",
+        "url": "https://log-osaka.jp/people/vol.41/ppl_vol41_1.html",
+        "supports": "S/N／仮設オフィスの記録"
+      },
+      {
+        "id": "hn-four",
+        "institution": "ワーナーミュージック・ジャパン｜/04",
+        "url": "https://wmg.jp/sakamoto-ryuichi/discography/3044",
+        "supports": "坂本龍一『/04』／ワーナーのジャケット"
+      },
+      {
+        "id": "hn-five",
+        "institution": "ワーナーミュージック・ジャパン｜/05",
+        "url": "https://wmg.jp/sakamoto-ryuichi/discography/2607",
+        "supports": "坂本龍一『/05』／ワーナーのジャケット"
+      },
+      {
+        "id": "hn-n04",
+        "institution": "中島デザイン｜/04",
+        "url": "https://www.nkjm-d.com/archive/ryuichi-sakamoto-04/",
+        "supports": "坂本龍一『/04』／中島デザインの記録"
+      },
+      {
+        "id": "hn-n05",
+        "institution": "中島デザイン｜/05",
+        "url": "https://www.nkjm-d.com/archive/ryuichi-sakamoto-05/",
+        "supports": "坂本龍一『/05』／中島デザインの記録"
+      },
+      {
+        "id": "hn-rit",
+        "institution": "リットーミュージック｜公式楽譜集の復刻",
+        "url": "https://www.rittor-music.co.jp/news/detail/19603/",
+        "supports": "坂本龍一『/04』『/05』オフィシャル・スコアブック／譜面の見開きと復刻の記録"
+      },
+      {
+        "id": "hn-noise",
+        "institution": "commmons｜out of noise の3仕様",
+        "url": "https://www.commmons.com/archive/carbonoffset/2009/000562.html",
+        "supports": "坂本龍一『out of noise』／三つの発売仕様"
+      },
+      {
+        "id": "hn-nnoise",
+        "institution": "中島デザイン｜Out Of Noise",
+        "url": "https://www.nkjm-d.com/archive/ryuichi-sakamoto-out-of-noise/",
+        "supports": "坂本龍一『out of noise』／作品アーカイブ"
+      },
+      {
+        "id": "hn-bttb",
+        "institution": "ワーナーミュージック・ジャパン｜BTTB 20周年盤",
+        "url": "https://wmg.jp/sakamoto-ryuichi/discography/19849",
+        "supports": "坂本龍一『BTTB』20周年盤／日本盤CDの表面"
+      },
+      {
+        "id": "hn-b20",
+        "institution": "中島デザイン｜BTTB 20周年盤",
+        "url": "https://www.nkjm-d.com/archive/bttb-20th-anniversary-edition-ryuichi-sakamoto/",
+        "supports": "坂本龍一『BTTB』20周年盤／中島デザインの記録"
+      },
+      {
+        "id": "hn-cinra",
+        "institution": "CINRA｜中村一義が語る写真家・佐内正史との制作",
+        "url": "https://www.cinra.net/article/report-201706-nakamurakazuyoshi?page=2",
+        "supports": "中村一義『犬と猫』／中村の回想と河川敷の写真、中村一義『最高築』／灰皿を再び使った理由"
+      },
+      {
+        "id": "hn-king",
+        "institution": "中島デザイン｜金字塔",
+        "url": "https://www.nkjm-d.com/archive/kazuyoshi-nakamura-kin-ji-to/",
+        "supports": "中村一義『金字塔』／中島デザインの図版"
+      },
+      {
+        "id": "hn-first",
+        "institution": "ユニバーサル ミュージック｜金字塔",
+        "url": "https://www.universal-music.co.jp/nakamura-kazuyoshi/products/phcl-5055/",
+        "supports": "中村一義『金字塔』／発売記録"
+      },
+      {
+        "id": "hn-re",
+        "institution": "ビクター｜最高築",
+        "url": "https://www.jvcmusic.co.jp/-/Discography/A023852/VIZL-1163.html",
+        "supports": "中村一義『最高築』／ビクターのジャケット"
+      },
+      {
+        "id": "hn-ju",
+        "institution": "ビクター｜十のアートワーク",
+        "url": "https://www.jvcmusic.co.jp/-/News/A023852/23.html",
+        "supports": "中村一義『十』／通常盤と初回限定盤を開く"
+      },
+      {
+        "id": "hn-arg",
+        "institution": "ロッキング・オン｜アルゼンチンババア",
+        "url": "https://www.rockinon.co.jp/business/publication/book/25695/",
+        "supports": "よしもとばなな・奈良美智『アルゼンチンババア』／出版社の書影と仕様"
+      },
+      {
+        "id": "hn-sh",
+        "institution": "中島デザイン｜講談社現代新書の刷新",
+        "url": "https://www.nkjm-d.com/archive/kodansha-gendai-shinsho-renewal-from-1738-issue-until-present/",
+        "supports": "講談社現代新書　装丁リニューアル／シリーズの装丁を見る"
+      },
+      {
+        "id": "hn-eu",
+        "institution": "EU・ジャパンフェスト日本委員会｜In-between 全14巻",
+        "url": "https://www.eu-japanfest.org/report/inbetween/",
+        "supports": "写真集『In-between』／全14巻の書影"
+      },
+      {
+        "id": "hn-fog",
+        "institution": "ロッキング・オン｜CLEAR in the FOG",
+        "url": "https://www.rockinon.co.jp/business/publication/book/25778/",
+        "supports": "CLEAR in the FOG／作品集の表紙"
+      },
+      {
+        "id": "hn-idea",
+        "institution": "誠文堂新光社｜アイデア 320号",
+        "url": "https://www.idea-mag.com/idea_magazine/320/",
+        "supports": "CLEAR in the FOG／『アイデア』320号"
+      },
+      {
+        "id": "hn-ue",
+        "institution": "羽鳥書店｜A Life with Camera",
+        "url": "https://www.hatorishoten.co.jp/items/4874087",
+        "supports": "上田義彦『A Life with Camera』／羽鳥書店の見開きと奥付情報"
+      },
+      {
+        "id": "hn-kab",
+        "institution": "版元ドットコム｜篠山紀信写真集",
+        "url": "https://www.hanmoto.com/bd/isbn/9784838105632",
+        "supports": "篠山紀信写真集『KABUKI by KISHIN』／本の寸法と刊行年"
+      },
+      {
+        "id": "hn-award",
+        "institution": "日本書籍出版協会｜第52回造本装幀コンクール 図録9ページ（PDF）",
+        "url": "https://www.jbpa.or.jp/zohon/zohon52-pict.pdf#page=9",
+        "supports": "篠山紀信写真集『KABUKI by KISHIN』／受賞図録の9ページ目（PDF）"
+      },
+      {
+        "id": "hn-made",
+        "institution": "Creative Boom｜2021年の本人インタビュー",
+        "url": "https://www.creativeboom.com/news/hideki-nakajima-made-in-japan-the-leading-japanese-graphic-designer-discusses-his-new-book/",
+        "supports": "HIDEKI NAKAJIMA: MADE in JAPAN／本人インタビュー（英語）"
+      },
+      {
+        "id": "hn-madebook",
+        "institution": "中島デザイン｜MADE in JAPAN の書誌と制作スタッフ",
+        "url": "https://nkjm5430.stores.jp/items/607d10eb1e746b6dcaddba02",
+        "supports": "HIDEKI NAKAJIMA: MADE in JAPAN／作品集の中面と仕様"
+      },
+      {
+        "id": "hn-museum",
+        "institution": "九州産業大学美術館｜2025年の展覧会",
+        "url": "https://www.kyusan-u.ac.jp/ksumuseum/past/2025/",
+        "supports": "HIDEKI NAKAJIMA: MADE in JAPAN／九州産業大学美術館の展示記録"
       }
     ],
     "source_ids": [
@@ -21760,7 +21982,44 @@
       "nakajima-cut-logotype",
       "nakajima-dune-logotype",
       "nakajima-h-logotype",
-      "nakajima-a-s-a-b-logotype"
+      "nakajima-a-s-a-b-logotype",
+      "hn-jw",
+      "hn-moma",
+      "hn-fact",
+      "hn-cut18",
+      "hn-cut23",
+      "hn-cut99",
+      "hn-font",
+      "hn-n",
+      "hn-cans",
+      "hn-take",
+      "hn-sn",
+      "hn-graf",
+      "hn-four",
+      "hn-five",
+      "hn-n04",
+      "hn-n05",
+      "hn-rit",
+      "hn-noise",
+      "hn-nnoise",
+      "hn-bttb",
+      "hn-b20",
+      "hn-cinra",
+      "hn-king",
+      "hn-first",
+      "hn-re",
+      "hn-ju",
+      "hn-arg",
+      "hn-sh",
+      "hn-eu",
+      "hn-fog",
+      "hn-idea",
+      "hn-ue",
+      "hn-kab",
+      "hn-award",
+      "hn-made",
+      "hn-madebook",
+      "hn-museum"
     ],
     "representatives": [
       {
@@ -21768,221 +22027,790 @@
         "creator": "中島英樹",
         "date": "2000",
         "domain": "平面作品",
-        "reason": "淡い白と灰色の面に、黄色い四角が加わります。 色の境目をゆっくりたどってみましょう。",
+        "reason": "黄色い正方形で、白い四角の右下が隠れています。白い面の右辺を下へ、底辺を右へ延ばすと、二本の線は黄色の中で出会います。",
         "limitation": "掲載した平面作品の画像を観察する例です。色と形の関係だけで、作者のすべての仕事を説明するものではありません。",
         "evidence": "https://www.nkjm-d.com/archive/unfinished-3-1-graphic-wave-5-exhibition/",
         "image_adoption": "採用済：公式JPEG1点、原寸を維持",
         "reading_intro": {
-          "heading": "白の中にある、小さな違い。",
+          "heading": "黄色の左上に、もう一つの角。",
           "lead": [
-            "淡い白と灰色の面に、黄色い四角が加わります。",
-            "色の境目をゆっくりたどってみましょう。"
+            "黄色い正方形で、白い四角の右下が隠れています。白い面の右辺を下へ、底辺を右へ延ばすと、二本の線は黄色の中で出会います。"
           ]
-        }
+        },
+        "anchor": "nakajima-unfinished-3-1"
       },
       {
-        "title": "雑誌『Cut（カット）』の誌面デザイン",
+        "title": "雑誌『Cut』の誌面デザイン",
         "creator": "中島英樹",
         "date": "1990–2018",
         "domain": "雑誌",
-        "reason": "雑誌では、写真と文字を一緒に見せます。 何を大きく置き、何から読んでもらうかもデザインの仕事です。",
+        "reason": "書店では、写真の顔と誌名が一度に目に入る。買って帰ると、今度は長いインタビューを読む。中島が『Cut』で相手にしたのは、この二通りの距離でした。 英国での個展の記録によれば、中島が設計の単位にしたのは一冊まるごと。写真の強さと本文の読みやすさを両立させながら、号ごとに文字の扱いを変えています。第18号と第23号の表紙に続けて、第99号を開いてみてください。",
         "limitation": "公式仕事リストの担当期間。特定号の画像は掲載していません。誌面の写真などの権利は別に確認します。",
-        "evidence": "https://www.nkjm-d.com/jp/all_work_list.html",
+        "evidence": "https://www.nkjm-d.com/archive/cut-no-18-cover/",
         "image_adoption": "未掲載",
         "reading_intro": {
-          "heading": "写真と文字を、本の中で出会わせる。",
+          "heading": "表紙の次の一枚まで。",
           "lead": [
-            "雑誌では、写真と文字を一緒に見せます。",
-            "何を大きく置き、何から読んでもらうかもデザインの仕事です。"
+            "書店では、写真の顔と誌名が一度に目に入る。買って帰ると、今度は長いインタビューを読む。中島が『Cut』で相手にしたのは、この二通りの距離でした。",
+            "英国での個展の記録によれば、中島が設計の単位にしたのは一冊まるごと。写真の強さと本文の読みやすさを両立させながら、号ごとに文字の扱いを変えています。第18号と第23号の表紙に続けて、第99号を開いてみてください。"
           ]
-        }
+        },
+        "anchor": "work-cut",
+        "references": [
+          {
+            "label": "第18号の表紙",
+            "url": "https://www.nkjm-d.com/archive/cut-no-18-cover/"
+          },
+          {
+            "label": "第23号の表紙",
+            "url": "https://www.nkjm-d.com/archive/cut-no-23-cover/"
+          },
+          {
+            "label": "第99号",
+            "url": "https://www.nkjm-d.com/archive/cut-no-99/"
+          },
+          {
+            "label": "英国個展の解説",
+            "url": "https://gallery.shu.ac.uk/event/hideki-nakajima/"
+          },
+          {
+            "label": "担当期間",
+            "url": "https://www.nkjm-d.com/jp/all_work_list.html"
+          }
+        ]
       },
       {
-        "title": "SEVEN EXHIBITION（セブン・エキシビション）",
+        "title": "SEVEN EXHIBITION",
         "creator": "中島英樹",
         "date": "2005",
         "domain": "展覧会ポスター",
-        "reason": "香港の展覧会を知らせるポスターです。 刷り上がった紙に、手で穴を開けました。 同じ印刷物でも、一枚ずつ少し違うものになります。",
+        "reason": "中島はもともと、薔薇をひどく野暮ったいモチーフだと思っていた。ドイツの雑誌『032c』で「外側と内側」という課題を受け、リルケの詩『薔薇の内部』を読んで、その見方が変わったと書いています。 翌2005年、香港の展覧会に向けて三種類を各100枚印刷。一枚ずつハトメで穴を開け、位置はそのつど手が決めました。DNPの写真では、額の上側だけを留めた紙に、かすかなしわまで見えます。",
         "limitation": "制作年は2005年、TDC受賞年は2006年。作品中の薔薇写真の撮影者と権利範囲が未確認のため画像は掲載していません。",
         "evidence": "https://tokyotypedirectorsclub.org/award/2006_grandprix/",
         "image_adoption": "未掲載",
         "reading_intro": {
-          "heading": "印刷したあとに、一枚ずつ手を加える。",
+          "heading": "刷り終えてから、300枚。",
           "lead": [
-            "香港の展覧会を知らせるポスターです。",
-            "刷り上がった紙に、手で穴を開けました。",
-            "同じ印刷物でも、一枚ずつ少し違うものになります。"
+            "中島はもともと、薔薇をひどく野暮ったいモチーフだと思っていた。ドイツの雑誌『032c』で「外側と内側」という課題を受け、リルケの詩『薔薇の内部』を読んで、その見方が変わったと書いています。",
+            "翌2005年、香港の展覧会に向けて三種類を各100枚印刷。一枚ずつハトメで穴を開け、位置はそのつど手が決めました。DNPの写真では、額の上側だけを留めた紙に、かすかなしわまで見えます。"
           ]
-        }
+        },
+        "anchor": "work-seven",
+        "references": [
+          {
+            "label": "東京TDCの図版3点と本人の文章",
+            "url": "https://tokyotypedirectorsclub.org/award/2006_grandprix/"
+          },
+          {
+            "label": "穴と額装の細部",
+            "url": "https://archives.ichigaya-letterpress.jp/contents/shueitai/koneta/koneta_061221.html"
+          }
+        ]
       },
       {
-        "title": "CLEAR in the FOG（クリア・イン・ザ・フォグ）",
+        "title": "CLEAR in the FOG",
         "creator": "中島英樹",
         "date": "2006",
-        "domain": "書籍",
-        "reason": "表紙に四角い穴を開け、別の小冊子を収められる本です。 実際の本では、画面だけでは分からない紙の手ざわりも大切です。",
+        "domain": "展覧会・作品集",
+        "reason": "2006年11月、銀座での個展に合わせて、ロッキング・オンが3,000部限定の作品集を刊行しました。表紙には四角い穴。そこにぴたりと合う小さな作品集は、誠文堂新光社の雑誌『アイデア』320号に印刷されています。 『CLEAR in the FOG 2』を切り抜いて、綴じて、大きな本に収める。作品集を完成させようとすると、手元の雑誌にはページが足りなくなる。どちらも大事にしたい読者には、ちょっと悩ましい仕掛けです。",
         "limitation": "2006年の書籍・展覧会。2008年はTDC受賞年、アーカイブの2013年はWeb掲載日。書籍の物撮り写真は撮影者の条件が未確認なので未掲載です。",
-        "evidence": "https://tokyotypedirectorsclub.org/award/2008_tdc_02/",
+        "evidence": "https://www.rockinon.co.jp/business/publication/book/25778/",
         "image_adoption": "未掲載",
         "reading_intro": {
-          "heading": "文字を読むだけでなく、紙のつくりも見る。",
+          "heading": "表紙の穴に入る本は、別の出版社から出た。",
           "lead": [
-            "表紙に四角い穴を開け、別の小冊子を収められる本です。",
-            "実際の本では、画面だけでは分からない紙の手ざわりも大切です。"
+            "2006年11月、銀座での個展に合わせて、ロッキング・オンが3,000部限定の作品集を刊行しました。表紙には四角い穴。そこにぴたりと合う小さな作品集は、誠文堂新光社の雑誌『アイデア』320号に印刷されています。",
+            "『CLEAR in the FOG 2』を切り抜いて、綴じて、大きな本に収める。作品集を完成させようとすると、手元の雑誌にはページが足りなくなる。どちらも大事にしたい読者には、ちょっと悩ましい仕掛けです。"
           ]
-        }
+        },
+        "anchor": "work-fog",
+        "references": [
+          {
+            "label": "作品集の表紙",
+            "url": "https://www.rockinon.co.jp/business/publication/book/25778/"
+          },
+          {
+            "label": "『アイデア』320号",
+            "url": "https://www.idea-mag.com/idea_magazine/320/"
+          },
+          {
+            "label": "二冊が収まる仕組み",
+            "url": "https://archives.ichigaya-letterpress.jp/contents/shueitai/koneta/koneta_061221.html"
+          },
+          {
+            "label": "本人による解説",
+            "url": "https://tokyotypedirectorsclub.org/award/2008_tdc_02/"
+          }
+        ]
       },
       {
-        "title": "S/N（エス・エヌ）",
-        "creator": "中島英樹（S/Nは坂本龍一との共同制作）",
+        "title": "S/N",
+        "creator": "坂本龍一 ＋ 中島英樹",
         "date": "2002",
         "domain": "共同制作の書籍",
-        "reason": "坂本龍一（さかもと りゅういち）との共同制作による本です。 一人の作品としてまとめず、それぞれの仕事を分けて見ます。",
+        "reason": "1999年、中島は坂本龍一、空里香、後藤繁雄と「code」で活動を始めます。ふだんはインターネットを介してつながる四人に、展覧会「new village」では仮設のオフィスが用意されました。 そのユニットの名で刊行された『S/N』は、坂本と中島の共同制作です。事務所に残る関連図版では、白い面の縁から文字の断片がのぞきます。どこまで隠しても、まだ文字だとわかるのか。",
         "limitation": "公式プロフィールの出版欄で確認。共同作者や収録内容の権利は別に扱い、画像は掲載していません。",
-        "evidence": "https://www.nkjm-d.com/jp/about_us.html",
+        "evidence": "https://www.nkjm-d.com/archive/ryuichi-sakamoto-hideki-nakajima-sn/",
         "image_adoption": "未掲載",
         "reading_intro": {
-          "heading": "音楽家と、デザインの仕事が出会う。",
+          "heading": "二人の本、四人の仕事場。",
           "lead": [
-            "坂本龍一（さかもと りゅういち）との共同制作による本です。",
-            "一人の作品としてまとめず、それぞれの仕事を分けて見ます。"
+            "1999年、中島は坂本龍一、空里香、後藤繁雄と「code」で活動を始めます。ふだんはインターネットを介してつながる四人に、展覧会「new village」では仮設のオフィスが用意されました。",
+            "そのユニットの名で刊行された『S/N』は、坂本と中島の共同制作です。事務所に残る関連図版では、白い面の縁から文字の断片がのぞきます。どこまで隠しても、まだ文字だとわかるのか。"
           ]
-        }
+        },
+        "anchor": "work-sn",
+        "references": [
+          {
+            "label": "S/Nの関連図版",
+            "url": "https://www.nkjm-d.com/archive/ryuichi-sakamoto-hideki-nakajima-sn/"
+          },
+          {
+            "label": "仮設オフィスの記録",
+            "url": "https://log-osaka.jp/people/vol.41/ppl_vol41_1.html"
+          },
+          {
+            "label": "出版記録",
+            "url": "https://www.nkjm-d.com/jp/about_us.html"
+          }
+        ]
       },
       {
         "title": "Unfinished #1-1 / Graphic Wave 5 Exhibition",
         "creator": "中島英樹",
         "date": "2000",
         "domain": "平面作品・ポスター",
-        "reason": "糸のような細い線が、黒い面の上で何度も曲がっています。線が集まる所と、空いている所を見比べましょう。",
+        "reason": "左上の明るい塊から一本だけ、右下へ抜ける線を追ってみます。暗がりで線の輪郭がほどけ、画面の端近くまで続く大きな輪が見えてきます。",
         "limitation": "ggg「Graphic Wave 2000」展（2000年9月）と本人解説でシリーズを確認。公式アーカイブの2013年はWeb掲載年。",
         "evidence": "https://www.nkjm-d.com/archive/unfinished-1-1-graphic-wave-5-exhibition/",
         "image_adoption": "採用済：公式JPEG、原寸を維持",
         "reading_intro": {
-          "heading": "細い線の動きを追う。",
+          "heading": "線が集まって、明るくなる。",
           "lead": [
-            "糸のような細い線が、黒い面の上で何度も曲がっています。線が集まる所と、空いている所を見比べましょう。"
+            "左上の明るい塊から一本だけ、右下へ抜ける線を追ってみます。暗がりで線の輪郭がほどけ、画面の端近くまで続く大きな輪が見えてきます。"
           ]
-        }
+        },
+        "anchor": "nakajima-unfinished-1-1-graphic-wave-5-exhibition"
       },
       {
         "title": "Unfinished #2-3 / Graphic Wave 5 Exhibition",
         "creator": "中島英樹",
         "date": "2000",
         "domain": "平面作品・ポスター",
-        "reason": "上の方の大きな色の面と、下の方の細い横線を見比べます。目の動き方はどう変わるでしょう。",
+        "reason": "下の帯を右から左へたどると、黒い線の一本一本が針の先ほどに細くなります。先端を上から順に結ぶと、青い面の左辺とよく似た傾きが現れます。",
         "limitation": "ggg「Graphic Wave 2000」展（2000年9月）と本人解説でシリーズを確認。公式アーカイブの2013年はWeb掲載年。",
         "evidence": "https://www.nkjm-d.com/archive/unfinished-2-3-graphic-wave-5-exhibition/",
         "image_adoption": "採用済：公式JPEG、原寸を維持",
         "reading_intro": {
-          "heading": "静かな面と、横に走る線。",
+          "heading": "横線の細い方は、どっちだろう。",
           "lead": [
-            "上の方の大きな色の面と、下の方の細い横線を見比べます。目の動き方はどう変わるでしょう。"
+            "下の帯を右から左へたどると、黒い線の一本一本が針の先ほどに細くなります。先端を上から順に結ぶと、青い面の左辺とよく似た傾きが現れます。"
           ]
-        }
+        },
+        "anchor": "nakajima-unfinished-2-3-graphic-wave-5-exhibition"
       },
       {
         "title": "Unfinished #3-2 / Graphic Wave 5 Exhibition",
         "creator": "中島英樹",
         "date": "2000",
         "domain": "平面作品・ポスター",
-        "reason": "淡い四角い枠が、少しずつずれて重なっています。黒い縦線を手がかりに、薄い線も探してみましょう。",
+        "reason": "太い黒の縦線は、上と下で短く右に折れます。すぐ右の細い線にも、よく似た折れ目があります。白地に小さな紙を何枚も重ねたように見えるところです。",
         "limitation": "ggg「Graphic Wave 2000」展（2000年9月）と本人解説でシリーズを確認。公式アーカイブの2013年はWeb掲載年。",
         "evidence": "https://www.nkjm-d.com/archive/unfinished-3-2-graphic-wave-5-exhibition/",
         "image_adoption": "採用済：公式JPEG、原寸を維持",
         "reading_intro": {
-          "heading": "白の中から、枠を見つける。",
+          "heading": "黒い括弧の、すぐ右。",
           "lead": [
-            "淡い四角い枠が、少しずつずれて重なっています。黒い縦線を手がかりに、薄い線も探してみましょう。"
+            "太い黒の縦線は、上と下で短く右に折れます。すぐ右の細い線にも、よく似た折れ目があります。白地に小さな紙を何枚も重ねたように見えるところです。"
           ]
-        }
+        },
+        "anchor": "nakajima-unfinished-3-2-graphic-wave-5-exhibition"
       },
       {
         "title": "Unfinished #3-3 / Graphic Wave 5 Exhibition",
         "creator": "中島英樹",
         "date": "2000",
         "domain": "平面作品・ポスター",
-        "reason": "赤い丸が、列になってくり返し現れます。丸の並び方と、その奥の淡い四角を見比べましょう。",
+        "reason": "黒い括弧も、その右の細い枠も、前の一枚とほぼ同じ位置です。赤い丸は上と右で画面をはみ出し、下方の細かな格子の途中で、ぴたりと途切れます。",
         "limitation": "ggg「Graphic Wave 2000」展（2000年9月）と本人解説でシリーズを確認。公式アーカイブの2013年はWeb掲載年。",
         "evidence": "https://www.nkjm-d.com/archive/unfinished-3-3-graphic-wave-5-exhibition/",
         "image_adoption": "採用済：公式JPEG、原寸を維持",
         "reading_intro": {
-          "heading": "丸が並ぶと、リズムになる。",
+          "heading": "赤い丸は、どこまで続くか。",
           "lead": [
-            "赤い丸が、列になってくり返し現れます。丸の並び方と、その奥の淡い四角を見比べましょう。"
+            "黒い括弧も、その右の細い枠も、前の一枚とほぼ同じ位置です。赤い丸は上と右で画面をはみ出し、下方の細かな格子の途中で、ぴたりと途切れます。"
           ]
-        }
+        },
+        "anchor": "nakajima-unfinished-3-3-graphic-wave-5-exhibition"
       },
       {
         "title": "Cut / Logotype",
         "creator": "中島英樹",
         "date": "制作年未確認",
         "domain": "ロゴ（名前を見せる文字の形）",
-        "reason": "文字の太さと、Cやuの内側の空きを見ます。細い線のDUNEと比べると、名前の印象が変わります。",
+        "reason": "小文字の u の内側に、白い溝が細く深く入っています。隣の C の内側はずっと広い。この二つの白を見たあとでは、同じくらい太く見えた黒い線にも太さの差が見えます。",
         "limitation": "公式Web掲載2013年。制作年は未確認。画像ファイル名の数字や雑誌の担当期間とは区別。",
         "evidence": "https://www.nkjm-d.com/archive/cut-logotype/",
         "image_adoption": "採用済：公式JPEG、原寸を維持",
         "reading_intro": {
-          "heading": "太い文字が、目に飛びこむ。",
+          "heading": "いちばん細いのは、白い部分。",
           "lead": [
-            "文字の太さと、Cやuの内側の空きを見ます。細い線のDUNEと比べると、名前の印象が変わります。"
+            "小文字の u の内側に、白い溝が細く深く入っています。隣の C の内側はずっと広い。この二つの白を見たあとでは、同じくらい太く見えた黒い線にも太さの差が見えます。"
           ]
-        }
+        },
+        "anchor": "nakajima-cut-logotype"
       },
       {
         "title": "Dune / Logotype",
         "creator": "中島英樹",
         "date": "制作年未確認",
         "domain": "ロゴ（名前を見せる文字の形）",
-        "reason": "細く横長の文字が、広い白の中に並びます。文字の高さと横幅、その周りの空きを見てみましょう。",
+        "reason": "D の右半分と U の底は、ゆるやかにふくらんでいます。N と E には曲線が一本もありません。細い線で高さを揃えた四文字を、曲線二つと直線二つに分けて読めます。",
         "limitation": "公式Web掲載2013年。制作年は未確認。画像ファイル名の数字や雑誌の担当期間とは区別。",
         "evidence": "https://www.nkjm-d.com/archive/dune-logotype/",
         "image_adoption": "採用済：公式JPEG、原寸を維持",
         "reading_intro": {
-          "heading": "細い線で、名前をつくる。",
+          "heading": "同じ U が、今度は横に開く。",
           "lead": [
-            "細く横長の文字が、広い白の中に並びます。文字の高さと横幅、その周りの空きを見てみましょう。"
+            "D の右半分と U の底は、ゆるやかにふくらんでいます。N と E には曲線が一本もありません。細い線で高さを揃えた四文字を、曲線二つと直線二つに分けて読めます。"
           ]
-        }
+        },
+        "anchor": "nakajima-dune-logotype"
       },
       {
         "title": "H / Logotype",
         "creator": "中島英樹",
         "date": "制作年未確認",
         "domain": "ロゴ（名前を見せる文字の形）",
-        "reason": "Hの形を、いくつもの線で囲んでいます。線がつながる角をたどると、厚みがあるように見えます。",
+        "reason": "二本の柱の先や横棒のつけ根に、ごく短い斜線があります。そこだけを隠してみると、厚みのあった文字が平行な線の束に戻ってゆきます。",
         "limitation": "公式Web掲載2013年。制作年は未確認。画像ファイル名の数字や雑誌の担当期間とは区別。",
         "evidence": "https://www.nkjm-d.com/archive/h-logotype/",
         "image_adoption": "採用済：公式JPEG、原寸を維持",
         "reading_intro": {
-          "heading": "一本の文字に、奥行きをつける。",
+          "heading": "斜めの短い線を、指で隠す。",
           "lead": [
-            "Hの形を、いくつもの線で囲んでいます。線がつながる角をたどると、厚みがあるように見えます。"
+            "二本の柱の先や横棒のつけ根に、ごく短い斜線があります。そこだけを隠してみると、厚みのあった文字が平行な線の束に戻ってゆきます。"
           ]
-        }
+        },
+        "anchor": "nakajima-h-logotype"
       },
       {
         "title": "A.S.A.B. / Logotype",
         "creator": "中島英樹",
         "date": "制作年未確認",
         "domain": "ロゴ（名前を見せる文字の形）",
-        "reason": "同じ青でも、文字の大きさを変えると役割が変わります。大きな名前と、その下の小さな言葉を見比べましょう。",
+        "reason": "上の三つの青い点が、四文字の区切りです。下には「A Sound As BLUE」。大きな二つの A は、小さな行ではそれぞれ一語目の A と三語目の As を指しています。",
         "limitation": "公式Web掲載2020年。制作年は未確認。画像ファイル名から制作年を推定しない。",
         "evidence": "https://www.nkjm-d.com/archive/a-s-a-b-logotype/",
         "image_adoption": "採用済：公式JPEG、原寸を維持",
         "reading_intro": {
-          "heading": "大きな名前と、小さな言葉。",
+          "heading": "丸を頼りに、四つの単語へ。",
           "lead": [
-            "同じ青でも、文字の大きさを変えると役割が変わります。大きな名前と、その下の小さな言葉を見比べましょう。"
+            "上の三つの青い点が、四文字の区切りです。下には「A Sound As BLUE」。大きな二つの A は、小さな行ではそれぞれ一語目の A と三語目の As を指しています。"
           ]
-        }
+        },
+        "anchor": "nakajima-a-s-a-b-logotype"
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "竹尾ペーパーショウ「白い紙」出品作",
+        "creator": "中島英樹 × 坂本龍一",
+        "date": "2001",
+        "domain": "紙と印刷",
+        "reason": "翌年の竹尾ペーパーショウでは、白を見分けるのに、まず紙そのものが九種類ありました。区画ごとに違う白い紙を置き、そこへ版を重ねる。クレジットは紙に凹凸をつける型押しです。 DNPの記録によると、《Unfinished》の淡い重ね刷りを作品集に再現するだけでも難しかったそうです。では、この九種類の紙を一冊の図録に載せるとしたら、どの紙に刷るのがいいでしょう。",
+        "anchor": "work-white",
+        "evidence": "https://www.nkjm-d.com/archive/takeo-paper-show-2001-i-am-working-hideki-nakajima-%C3%97-ryuichi-sakamoto/",
+        "reading_intro": {
+          "heading": "九種類の白を、隣り合わせに。",
+          "lead": [
+            "翌年の竹尾ペーパーショウでは、白を見分けるのに、まず紙そのものが九種類ありました。区画ごとに違う白い紙を置き、そこへ版を重ねる。クレジットは紙に凹凸をつける型押しです。",
+            "DNPの記録によると、《Unfinished》の淡い重ね刷りを作品集に再現するだけでも難しかったそうです。では、この九種類の紙を一冊の図録に載せるとしたら、どの紙に刷るのがいいでしょう。"
+          ]
+        },
+        "references": [
+          {
+            "label": "二人の出品作",
+            "url": "https://www.nkjm-d.com/archive/takeo-paper-show-2001-i-am-working-hideki-nakajima-%C3%97-ryuichi-sakamoto/"
+          },
+          {
+            "label": "竹尾の展覧会記録",
+            "url": "https://takeopaper.com/finder/tps/2001/"
+          },
+          {
+            "label": "紙と型押しの近接写真",
+            "url": "https://archives.ichigaya-letterpress.jp/contents/shueitai/koneta/koneta_061221.html"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "ナカジマフォント",
+        "creator": "中島英樹",
+        "date": "2006年展に出品",
+        "domain": "書体設計",
+        "reason": "2006年の個展には、本人が設計した書体が太い順に Bold、Medium、Regular、Thin と並びました。会場で配るチラシも、この書体を使った実例です。 事務所の書体見本では、O と Q を探してみてください。丸の中にどれだけ白を残すか。Q のしっぽをどこから出すか。隣には、点と線でできた nkjm Net もあります。",
+        "anchor": "work-type",
+        "evidence": "https://www.nkjm-d.com/archive/category/works/font/",
+        "reading_intro": {
+          "heading": "太さを変えても、同じ顔に見えるか。",
+          "lead": [
+            "2006年の個展には、本人が設計した書体が太い順に Bold、Medium、Regular、Thin と並びました。会場で配るチラシも、この書体を使った実例です。",
+            "事務所の書体見本では、O と Q を探してみてください。丸の中にどれだけ白を残すか。Q のしっぽをどこから出すか。隣には、点と線でできた nkjm Net もあります。"
+          ]
+        },
+        "references": [
+          {
+            "label": "事務所の書体見本7点",
+            "url": "https://www.nkjm-d.com/archive/category/works/font/"
+          },
+          {
+            "label": "展示された4種",
+            "url": "https://archives.ichigaya-letterpress.jp/contents/shueitai/koneta/koneta_061221.html"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "ネスカフェ N",
+        "creator": "中島英樹",
+        "date": "2001",
+        "domain": "パッケージ",
+        "reason": "ロゴの見本を開いてから、DNPの展示写真で缶の端に目を移してください。斜めに走る太い線が、筒の丸みに沿って奥へ回り込んでいきます。缶をどこまで回すと、N が読めなくなるでしょう。",
+        "anchor": "work-coffee",
+        "evidence": "https://www.nkjm-d.com/archive/nescafe-n-logotype/",
+        "reading_intro": {
+          "heading": "N を一本の缶に巻く。",
+          "lead": [
+            "ロゴの見本を開いてから、DNPの展示写真で缶の端に目を移してください。斜めに走る太い線が、筒の丸みに沿って奥へ回り込んでいきます。缶をどこまで回すと、N が読めなくなるでしょう。"
+          ]
+        },
+        "references": [
+          {
+            "label": "ロゴの平面図",
+            "url": "https://www.nkjm-d.com/archive/nescafe-n-logotype/"
+          },
+          {
+            "label": "缶を並べた展示写真",
+            "url": "https://archives.ichigaya-letterpress.jp/contents/shueitai/koneta/koneta_061221.html"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "坂本龍一『/04』",
+        "creator": "中島英樹",
+        "date": "2004",
+        "domain": "CDジャケット",
+        "reason": "坂本が古いデジタルカメラの写真をJPEGに変換したところ、縞模様が現れた。その画像を受け取った中島が、機械の起こした偶然をジャケットに生かしました。『Closer』の話をしたのと同じ放送で、二人は裏側にうっすら建物らしきものが残っているとも話しています。",
+        "anchor": "work-slash04",
+        "evidence": "https://wmg.jp/sakamoto-ryuichi/discography/3044",
+        "reading_intro": {
+          "heading": "写真を変換したら、縞が出た。",
+          "lead": [
+            "坂本が古いデジタルカメラの写真をJPEGに変換したところ、縞模様が現れた。その画像を受け取った中島が、機械の起こした偶然をジャケットに生かしました。『Closer』の話をしたのと同じ放送で、二人は裏側にうっすら建物らしきものが残っているとも話しています。"
+          ]
+        },
+        "references": [
+          {
+            "label": "ワーナーのジャケット",
+            "url": "https://wmg.jp/sakamoto-ryuichi/discography/3044"
+          },
+          {
+            "label": "二人の対談",
+            "url": "https://www.j-wave.co.jp/original/radiosakamoto/program/041226.htm"
+          },
+          {
+            "label": "中島デザインの記録",
+            "url": "https://www.nkjm-d.com/archive/ryuichi-sakamoto-04/"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "坂本龍一『/05』",
+        "creator": "中島英樹",
+        "date": "2005",
+        "domain": "CDジャケット",
+        "reason": "『/04』の黒い線は上から下へ。『/05』では左から右へ。二枚を同じ向きで並べると、赤い小さな文字がどちらも中央の少し上、少し右にあります。目印が動かないので、線の向きが替わったことが際立ちます。",
+        "anchor": "work-slash05",
+        "evidence": "https://wmg.jp/sakamoto-ryuichi/discography/2607",
+        "reading_intro": {
+          "heading": "一年後、線が横を向く。",
+          "lead": [
+            "『/04』の黒い線は上から下へ。『/05』では左から右へ。二枚を同じ向きで並べると、赤い小さな文字がどちらも中央の少し上、少し右にあります。目印が動かないので、線の向きが替わったことが際立ちます。"
+          ]
+        },
+        "references": [
+          {
+            "label": "ワーナーのジャケット",
+            "url": "https://wmg.jp/sakamoto-ryuichi/discography/2607"
+          },
+          {
+            "label": "中島デザインの記録",
+            "url": "https://www.nkjm-d.com/archive/ryuichi-sakamoto-05/"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "坂本龍一『/04』『/05』オフィシャル・スコアブック",
+        "creator": "監修　坂本龍一／アートディレクション　中島英樹",
+        "date": "2005",
+        "domain": "楽譜集",
+        "reason": "楽譜は、両手がふさがったまま、少し離れて読む本です。坂本も紙選びに加わり、目にやさしい色を選びました。紙面には意図的にインクのにじみやかすれも残しています。リットーミュージックの復刻版は2024年刊。原書とは用紙の一部が違います。",
+        "anchor": "work-scores",
+        "evidence": "https://www.rittor-music.co.jp/news/detail/19603/",
+        "reading_intro": {
+          "heading": "譜面台から見る紙の色。",
+          "lead": [
+            "楽譜は、両手がふさがったまま、少し離れて読む本です。坂本も紙選びに加わり、目にやさしい色を選びました。紙面には意図的にインクのにじみやかすれも残しています。リットーミュージックの復刻版は2024年刊。原書とは用紙の一部が違います。"
+          ]
+        },
+        "references": [
+          {
+            "label": "譜面の見開きと復刻の記録",
+            "url": "https://www.rittor-music.co.jp/news/detail/19603/"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "坂本龍一『out of noise』",
+        "creator": "中島英樹",
+        "date": "2009",
+        "domain": "音楽パッケージ",
+        "reason": "2009年3月4日、フルアートワーク盤、パッケージレス盤、アナログ盤が同時に発売されました。中島デザインの仕事リストには、三つが一行ずつ載っています。同じ音楽を買う人が、手元に何を残すかまで選べるようになった一例です。",
+        "anchor": "work-noise",
+        "evidence": "https://www.nkjm-d.com/archive/ryuichi-sakamoto-out-of-noise/",
+        "reading_intro": {
+          "heading": "包装を減らした盤にも、デザインの仕事がある。",
+          "lead": [
+            "2009年3月4日、フルアートワーク盤、パッケージレス盤、アナログ盤が同時に発売されました。中島デザインの仕事リストには、三つが一行ずつ載っています。同じ音楽を買う人が、手元に何を残すかまで選べるようになった一例です。"
+          ]
+        },
+        "references": [
+          {
+            "label": "作品アーカイブ",
+            "url": "https://www.nkjm-d.com/archive/ryuichi-sakamoto-out-of-noise/"
+          },
+          {
+            "label": "三つの発売仕様",
+            "url": "https://www.commmons.com/archive/carbonoffset/2009/000562.html"
+          },
+          {
+            "label": "仕事リスト",
+            "url": "https://www.nkjm-d.com/jp/all_work_list.html"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "坂本龍一『BTTB』20周年盤",
+        "creator": "中島英樹",
+        "date": "2018",
+        "domain": "音楽パッケージ",
+        "reason": "正方形に二文字ずつ二段。左上、右上、右下を B が占め、左下だけが T です。B の中の白い穴を数えると六つ。下の段だけ、T の足もとに広い空きができます。ここで見ているのは2018年の日本盤CDです。",
+        "anchor": "work-bttb",
+        "evidence": "https://wmg.jp/sakamoto-ryuichi/discography/19849",
+        "reading_intro": {
+          "heading": "四隅のうち、三つが B。",
+          "lead": [
+            "正方形に二文字ずつ二段。左上、右上、右下を B が占め、左下だけが T です。B の中の白い穴を数えると六つ。下の段だけ、T の足もとに広い空きができます。ここで見ているのは2018年の日本盤CDです。"
+          ]
+        },
+        "references": [
+          {
+            "label": "日本盤CDの表面",
+            "url": "https://wmg.jp/sakamoto-ryuichi/discography/19849"
+          },
+          {
+            "label": "中島デザインの記録",
+            "url": "https://www.nkjm-d.com/archive/bttb-20th-anniversary-edition-ryuichi-sakamoto/"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "中村一義『犬と猫』",
+        "creator": "写真　佐内正史／デザイン　中島英樹",
+        "date": "1997",
+        "domain": "シングルジャケット",
+        "reason": "中村一義がデビューシングルを中島に頼み、写真家を紹介してほしいと相談したとき、見せてもらったのは佐内正史の撮ったフィギュアの写真でした。 撮影の日、中島がほしがったのは朝の空気。中村の記憶では、集合は午前4時ごろ。雨あがりの江戸川の河川敷で、もやが晴れると、いくつものサッカーゴールが現れました。佐内がシャッターを切ったのは、その瞬間です。",
+        "anchor": "work-dog",
+        "evidence": "https://www.cinra.net/article/report-201706-nakamurakazuyoshi?page=2",
+        "reading_intro": {
+          "heading": "午前4時の河川敷。",
+          "lead": [
+            "中村一義がデビューシングルを中島に頼み、写真家を紹介してほしいと相談したとき、見せてもらったのは佐内正史の撮ったフィギュアの写真でした。",
+            "撮影の日、中島がほしがったのは朝の空気。中村の記憶では、集合は午前4時ごろ。雨あがりの江戸川の河川敷で、もやが晴れると、いくつものサッカーゴールが現れました。佐内がシャッターを切ったのは、その瞬間です。"
+          ]
+        },
+        "references": [
+          {
+            "label": "中村の回想と河川敷の写真",
+            "url": "https://www.cinra.net/article/report-201706-nakamurakazuyoshi?page=2"
+          },
+          {
+            "label": "デザインの記録",
+            "url": "https://www.nkjm-d.com/jp/all_work_list.html"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "中村一義『金字塔』",
+        "creator": "写真　佐内正史／デザイン　中島英樹",
+        "date": "1997",
+        "domain": "アルバムジャケット",
+        "reason": "灰皿に煙草が一本、まっすぐに立っています。背景に空を広くとると、指でつまめるほどのものが、たしかに塔に見えてくる。写真と題名を交互に見る楽しみがある一枚です。",
+        "anchor": "work-king",
+        "evidence": "https://www.nkjm-d.com/archive/kazuyoshi-nakamura-kin-ji-to/",
+        "reading_intro": {
+          "heading": "空を背に、一本だけ。",
+          "lead": [
+            "灰皿に煙草が一本、まっすぐに立っています。背景に空を広くとると、指でつまめるほどのものが、たしかに塔に見えてくる。写真と題名を交互に見る楽しみがある一枚です。"
+          ]
+        },
+        "references": [
+          {
+            "label": "中島デザインの図版",
+            "url": "https://www.nkjm-d.com/archive/kazuyoshi-nakamura-kin-ji-to/"
+          },
+          {
+            "label": "発売記録",
+            "url": "https://www.universal-music.co.jp/nakamura-kazuyoshi/products/phcl-5055/"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "中村一義『最高築』",
+        "creator": "写真　佐内正史／デザイン　中島英樹",
+        "date": "2017",
+        "domain": "アルバムジャケット",
+        "reason": "デビュー20周年のセルフカバー盤。『金字塔』と同じ灰皿に、今度は煙草がばらばらに散っています。中村は、佐内と話して、昔の自分をなぞるより今の自分を残そうと考えたそうです。二枚の間の20年が、煙草の倒れ方に出ています。",
+        "anchor": "work-re",
+        "evidence": "https://www.jvcmusic.co.jp/-/Discography/A023852/VIZL-1163.html",
+        "reading_intro": {
+          "heading": "同じ灰皿を、20年後にもう一度。",
+          "lead": [
+            "デビュー20周年のセルフカバー盤。『金字塔』と同じ灰皿に、今度は煙草がばらばらに散っています。中村は、佐内と話して、昔の自分をなぞるより今の自分を残そうと考えたそうです。二枚の間の20年が、煙草の倒れ方に出ています。"
+          ]
+        },
+        "references": [
+          {
+            "label": "ビクターのジャケット",
+            "url": "https://www.jvcmusic.co.jp/-/Discography/A023852/VIZL-1163.html"
+          },
+          {
+            "label": "灰皿を再び使った理由",
+            "url": "https://www.cinra.net/article/report-201706-nakamurakazuyoshi?page=2"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "中村一義『十』",
+        "creator": "写真　佐内正史／アートデザイン　中島英樹",
+        "date": "2020",
+        "domain": "アルバムジャケット",
+        "reason": "10枚目のオリジナルアルバム。佐内は約一年、日常の景色に潜む十字を撮りためました。通常盤では黒く、初回限定盤では赤く浮かぶ十字。さきほどの『H』のように一本ずつ線を引く代わりに、ここでは写真の中に一文字が見つかります。",
+        "anchor": "work-ju",
+        "evidence": "https://www.jvcmusic.co.jp/-/News/A023852/23.html",
+        "reading_intro": {
+          "heading": "十という字を、街で拾う。",
+          "lead": [
+            "10枚目のオリジナルアルバム。佐内は約一年、日常の景色に潜む十字を撮りためました。通常盤では黒く、初回限定盤では赤く浮かぶ十字。さきほどの『H』のように一本ずつ線を引く代わりに、ここでは写真の中に一文字が見つかります。"
+          ]
+        },
+        "references": [
+          {
+            "label": "通常盤と初回限定盤を開く",
+            "url": "https://www.jvcmusic.co.jp/-/News/A023852/23.html"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "よしもとばなな・奈良美智『アルゼンチンババア』",
+        "creator": "文　よしもとばなな／絵・写真　奈良美智／装丁　中島英樹",
+        "date": "2002",
+        "domain": "装丁",
+        "reason": "小説とその英訳、奈良美智の絵と写真。四通りの読み方ができる本を、角度によって光り方の変わるホログラムのケースに収めました。ここで扱うのはロッキング・オンの単行本。翌年、第34回講談社出版文化賞ブックデザイン賞を受けました。",
+        "anchor": "work-arg",
+        "evidence": "https://www.rockinon.co.jp/business/publication/book/25695/",
+        "reading_intro": {
+          "heading": "本を傾けるところから始まる。",
+          "lead": [
+            "小説とその英訳、奈良美智の絵と写真。四通りの読み方ができる本を、角度によって光り方の変わるホログラムのケースに収めました。ここで扱うのはロッキング・オンの単行本。翌年、第34回講談社出版文化賞ブックデザイン賞を受けました。"
+          ]
+        },
+        "references": [
+          {
+            "label": "出版社の書影と仕様",
+            "url": "https://www.rockinon.co.jp/business/publication/book/25695/"
+          },
+          {
+            "label": "受賞記録",
+            "url": "https://www.nkjm-d.com/jp/about_us.html"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "講談社現代新書　装丁リニューアル",
+        "creator": "中島英樹",
+        "date": "2004–",
+        "domain": "シリーズ装丁",
+        "reason": "中島デザインの記録で、衣替えの起点は第1738番。白いカバーの上に、書名と著者名と色のついた四角が置かれます。『Unfinished #3-1』の黄色い四角と違って、こちらの四角には、ほかの巻と並べたときの仕事もあります。",
+        "anchor": "work-sh",
+        "evidence": "https://www.nkjm-d.com/archive/kodansha-gendai-shinsho-renewal-from-1738-issue-until-present/",
+        "reading_intro": {
+          "heading": "白い一冊を、書棚で見つける。",
+          "lead": [
+            "中島デザインの記録で、衣替えの起点は第1738番。白いカバーの上に、書名と著者名と色のついた四角が置かれます。『Unfinished #3-1』の黄色い四角と違って、こちらの四角には、ほかの巻と並べたときの仕事もあります。"
+          ]
+        },
+        "references": [
+          {
+            "label": "シリーズの装丁を見る",
+            "url": "https://www.nkjm-d.com/archive/kodansha-gendai-shinsho-renewal-from-1738-issue-until-present/"
+          },
+          {
+            "label": "担当開始年",
+            "url": "https://www.nkjm-d.com/jp/all_work_list.html"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "写真集『In-between』",
+        "creator": "ブックデザイン　中島英樹",
+        "date": "2005年刊行開始",
+        "domain": "シリーズ装丁",
+        "reason": "13人の写真家が当時のEU加盟25か国を撮った全14巻。撮影した国と写真家に合わせて、巻ごとにテーマカラーも書体も変えています。第2巻、港千尋の『フランス、ギリシャ』に選んだのは、細身の秀英細明朝体です。",
+        "anchor": "work-eu",
+        "evidence": "https://www.eu-japanfest.org/report/inbetween/",
+        "reading_intro": {
+          "heading": "同じシリーズで、書体を替える。",
+          "lead": [
+            "13人の写真家が当時のEU加盟25か国を撮った全14巻。撮影した国と写真家に合わせて、巻ごとにテーマカラーも書体も変えています。第2巻、港千尋の『フランス、ギリシャ』に選んだのは、細身の秀英細明朝体です。"
+          ]
+        },
+        "references": [
+          {
+            "label": "全14巻の書影",
+            "url": "https://www.eu-japanfest.org/report/inbetween/"
+          },
+          {
+            "label": "DNPによる書体の解説",
+            "url": "https://archives.ichigaya-letterpress.jp/contents/shueitai/koneta/koneta_061221.html"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "上田義彦『A Life with Camera』",
+        "creator": "写真　上田義彦／編集　上田義彦・菅付雅信・中島英樹／ブックデザイン　中島英樹",
+        "date": "2015",
+        "domain": "写真集",
+        "reason": "上田義彦が30年あまり撮ってきた肖像、自然、スナップ、広告。中島は上田、菅付雅信とともに編集にも名を連ねます。一枚の写真の隣に何を置くか。次の一枚は、ページをめくるまで伏せておくか。586ページという厚みは、そんな判断の積み重ねでもあります。",
+        "anchor": "work-ue",
+        "evidence": "https://www.hatorishoten.co.jp/items/4874087",
+        "reading_intro": {
+          "heading": "586ページの順番を決める。",
+          "lead": [
+            "上田義彦が30年あまり撮ってきた肖像、自然、スナップ、広告。中島は上田、菅付雅信とともに編集にも名を連ねます。一枚の写真の隣に何を置くか。次の一枚は、ページをめくるまで伏せておくか。586ページという厚みは、そんな判断の積み重ねでもあります。"
+          ]
+        },
+        "references": [
+          {
+            "label": "羽鳥書店の見開きと奥付情報",
+            "url": "https://www.hatorishoten.co.jp/items/4874087"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "篠山紀信写真集『KABUKI by KISHIN』",
+        "creator": "写真　篠山紀信／装幀　中島英樹",
+        "date": "2017",
+        "domain": "写真集",
+        "reason": "高さ41センチの大判です。造本装幀コンクールの記録写真には、顔がいっぱいに迫る面と、黒地に赤い書名だけが浮かぶ面が並んでいます。見開きに移ると、今度は舞台も客席も一望できる。本を持つ手は動いていないのに、客席のずっと後ろまで引いて見たような気がします。",
+        "anchor": "work-kab",
+        "evidence": "https://www.jbpa.or.jp/zohon/zohon52-pict.pdf#page=9",
+        "reading_intro": {
+          "heading": "隈取りから、客席のいちばん奥まで。",
+          "lead": [
+            "高さ41センチの大判です。造本装幀コンクールの記録写真には、顔がいっぱいに迫る面と、黒地に赤い書名だけが浮かぶ面が並んでいます。見開きに移ると、今度は舞台も客席も一望できる。本を持つ手は動いていないのに、客席のずっと後ろまで引いて見たような気がします。"
+          ]
+        },
+        "references": [
+          {
+            "label": "受賞図録の9ページ目（PDF）",
+            "url": "https://www.jbpa.or.jp/zohon/zohon52-pict.pdf#page=9"
+          },
+          {
+            "label": "本の寸法と刊行年",
+            "url": "https://www.hanmoto.com/bd/isbn/9784838105632"
+          }
+        ]
+      },
+      {
+        "image_adoption": "外部の資料を案内",
+        "limitation": "作品の写真や書影は出典先で参照。",
+        "title": "HIDEKI NAKAJIMA: MADE in JAPAN",
+        "creator": "選定・アートディレクション・デザイン　中島英樹",
+        "date": "2021",
+        "domain": "作品集",
+        "reason": "一万点を超える仕事から、中島自身が図版を約700点選びました。カラー図版264ページ、モノクロの文章32ページ。印刷所から上がってくる見積もりとページ数をにらみながら、ぎりぎりまで本の構成を練り直したといいます。 『Cut』で一冊の流れを考え、上田義彦の写真を一冊に編んだ人が、ここでは自分の三十年を並べ替えています。2025年、九州産業大学美術館は、この本に収められた作品を中心に展覧会を開きました。",
+        "anchor": "work-made",
+        "evidence": "https://nkjm5430.stores.jp/items/607d10eb1e746b6dcaddba02",
+        "reading_intro": {
+          "heading": "自分の仕事を、もう一度編集する。",
+          "lead": [
+            "一万点を超える仕事から、中島自身が図版を約700点選びました。カラー図版264ページ、モノクロの文章32ページ。印刷所から上がってくる見積もりとページ数をにらみながら、ぎりぎりまで本の構成を練り直したといいます。",
+            "『Cut』で一冊の流れを考え、上田義彦の写真を一冊に編んだ人が、ここでは自分の三十年を並べ替えています。2025年、九州産業大学美術館は、この本に収められた作品を中心に展覧会を開きました。"
+          ]
+        },
+        "references": [
+          {
+            "label": "作品集の中面と仕様",
+            "url": "https://nkjm5430.stores.jp/items/607d10eb1e746b6dcaddba02"
+          },
+          {
+            "label": "本人インタビュー（英語）",
+            "url": "https://www.creativeboom.com/news/hideki-nakajima-made-in-japan-the-leading-japanese-graphic-designer-discusses-his-new-book/"
+          },
+          {
+            "label": "九州産業大学美術館の展示記録",
+            "url": "https://www.kyusan-u.ac.jp/ksumuseum/past/2025/"
+          }
+        ]
       }
     ],
     "period_bands": [
       "1950-1999",
       "2000plus"
     ],
-    "period_band_note": "本人の生没年ではなく、本文で扱う1990年代から2010年代の仕事を区分。",
+    "period_band_note": "雑誌の担当から自選作品集の刊行まで。没後の展示は別記。",
     "external_preview_images": [],
     "adopted_images": [
       {
@@ -22009,14 +22837,13 @@
         "license": "著作権のある作品です。第三者による再利用は自由ではありません。",
         "visual_notes": [
           {
-            "title": "白の違いを探す。",
-            "text": "ほとんど白く見えても、少し灰色がかった面があります。境目をたどると、いくつもの長方形が見えてきます。"
-          },
-          {
-            "title": "黄色で、目の止まる場所が変わる。",
-            "text": "明るい黄色の四角は、右側の中央より少し下にあります。淡い面と比べて、どこに最初に目が向くか確かめてみましょう。"
+            "title": "黄色の左上に、もう一つの角。",
+            "text": "黄色い正方形で、白い四角の右下が隠れています。白い面の右辺を下へ、底辺を右へ延ばすと、二本の線は黄色の中で出会います。"
           }
-        ]
+        ],
+        "presentation": {
+          "anchor": "nakajima-unfinished-3-1"
+        }
       },
       {
         "id": "nakajima-unfinished-1-1-graphic-wave-5-exhibition",
@@ -22044,8 +22871,8 @@
         "date_note": "ggg「Graphic Wave 2000」展（2000年9月）と本人解説でシリーズを確認。公式アーカイブの2013年はWeb掲載年。",
         "visual_notes": [
           {
-            "title": "細い線の動きを追う。",
-            "text": "糸のような細い線が、黒い面の上で何度も曲がっています。線が集まる所と、空いている所を見比べましょう。"
+            "title": "線が集まって、明るくなる。",
+            "text": "左上の明るい塊から一本だけ、右下へ抜ける線を追ってみます。暗がりで線の輪郭がほどけ、画面の端近くまで続く大きな輪が見えてきます。"
           }
         ]
       },
@@ -22075,8 +22902,8 @@
         "date_note": "ggg「Graphic Wave 2000」展（2000年9月）と本人解説でシリーズを確認。公式アーカイブの2013年はWeb掲載年。",
         "visual_notes": [
           {
-            "title": "静かな面と、横に走る線。",
-            "text": "上の方の大きな色の面と、下の方の細い横線を見比べます。目の動き方はどう変わるでしょう。"
+            "title": "横線の細い方は、どっちだろう。",
+            "text": "下の帯を右から左へたどると、黒い線の一本一本が針の先ほどに細くなります。先端を上から順に結ぶと、青い面の左辺とよく似た傾きが現れます。"
           }
         ]
       },
@@ -22106,8 +22933,8 @@
         "date_note": "ggg「Graphic Wave 2000」展（2000年9月）と本人解説でシリーズを確認。公式アーカイブの2013年はWeb掲載年。",
         "visual_notes": [
           {
-            "title": "白の中から、枠を見つける。",
-            "text": "淡い四角い枠が、少しずつずれて重なっています。黒い縦線を手がかりに、薄い線も探してみましょう。"
+            "title": "黒い括弧の、すぐ右。",
+            "text": "太い黒の縦線は、上と下で短く右に折れます。すぐ右の細い線にも、よく似た折れ目があります。白地に小さな紙を何枚も重ねたように見えるところです。"
           }
         ]
       },
@@ -22137,8 +22964,8 @@
         "date_note": "ggg「Graphic Wave 2000」展（2000年9月）と本人解説でシリーズを確認。公式アーカイブの2013年はWeb掲載年。",
         "visual_notes": [
           {
-            "title": "丸が並ぶと、リズムになる。",
-            "text": "赤い丸が、列になってくり返し現れます。丸の並び方と、その奥の淡い四角を見比べましょう。"
+            "title": "赤い丸は、どこまで続くか。",
+            "text": "黒い括弧も、その右の細い枠も、前の一枚とほぼ同じ位置です。赤い丸は上と右で画面をはみ出し、下方の細かな格子の途中で、ぴたりと途切れます。"
           }
         ]
       },
@@ -22168,8 +22995,8 @@
         "date_note": "公式Web掲載2013年。制作年は未確認。画像ファイル名の数字や雑誌の担当期間とは区別。",
         "visual_notes": [
           {
-            "title": "太い文字が、目に飛びこむ。",
-            "text": "文字の太さと、Cやuの内側の空きを見ます。細い線のDUNEと比べると、名前の印象が変わります。"
+            "title": "いちばん細いのは、白い部分。",
+            "text": "小文字の u の内側に、白い溝が細く深く入っています。隣の C の内側はずっと広い。この二つの白を見たあとでは、同じくらい太く見えた黒い線にも太さの差が見えます。"
           }
         ]
       },
@@ -22199,8 +23026,8 @@
         "date_note": "公式Web掲載2013年。制作年は未確認。画像ファイル名の数字や雑誌の担当期間とは区別。",
         "visual_notes": [
           {
-            "title": "細い線で、名前をつくる。",
-            "text": "細く横長の文字が、広い白の中に並びます。文字の高さと横幅、その周りの空きを見てみましょう。"
+            "title": "同じ U が、今度は横に開く。",
+            "text": "D の右半分と U の底は、ゆるやかにふくらんでいます。N と E には曲線が一本もありません。細い線で高さを揃えた四文字を、曲線二つと直線二つに分けて読めます。"
           }
         ]
       },
@@ -22230,8 +23057,8 @@
         "date_note": "公式Web掲載2013年。制作年は未確認。画像ファイル名の数字や雑誌の担当期間とは区別。",
         "visual_notes": [
           {
-            "title": "一本の文字に、奥行きをつける。",
-            "text": "Hの形を、いくつもの線で囲んでいます。線がつながる角をたどると、厚みがあるように見えます。"
+            "title": "斜めの短い線を、指で隠す。",
+            "text": "二本の柱の先や横棒のつけ根に、ごく短い斜線があります。そこだけを隠してみると、厚みのあった文字が平行な線の束に戻ってゆきます。"
           }
         ]
       },
@@ -22261,8 +23088,8 @@
         "date_note": "公式Web掲載2020年。制作年は未確認。画像ファイル名から制作年を推定しない。",
         "visual_notes": [
           {
-            "title": "大きな名前と、小さな言葉。",
-            "text": "同じ青でも、文字の大きさを変えると役割が変わります。大きな名前と、その下の小さな言葉を見比べましょう。"
+            "title": "丸を頼りに、四つの単語へ。",
+            "text": "上の三つの青い点が、四文字の区切りです。下には「A Sound As BLUE」。大きな二つの A は、小さな行ではそれぞれ一語目の A と三語目の As を指しています。"
           }
         ]
       }
@@ -22274,21 +23101,30 @@
     "supplemental_explainer_count": 0,
     "has_generated_visual_material": false,
     "reading_intro": {
-      "heading": "文字も、紙も、気持ちを伝える。",
+      "heading": "Jの先の、たった2ミリ。",
       "lead": [
-        "中島英樹は、雑誌や本、音楽のジャケットをつくった日本のデザイナーです。",
-        "文字を読むためだけでなく、形として見せることも大切にしました。",
-        "白の中にある色の違い、紙に開いた穴、文字の重なり。",
-        "ぱっと見たときと、よく見たときで、発見が変わるのが面白いところです。"
+        "2004年の暮れ、坂本龍一のラジオ番組に、中島英樹がレコードを一枚持ってきた。ジョイ・ディヴィジョンの『Closer』。ジャケットを前にして、二人が話し込んだのは、バンド名の頭文字、Jの先っぽのことだった。",
+        "消え入りそうな、長さにして2ミリほどの線。中島が持っていたCDでは、書体ごと変わっていたという。",
+        "この小さな違いに気づく人が、雑誌『Cut』のあの太い三文字をつくった。"
       ],
       "looking_questions": [
-        "白く見える所にも、少し違う色がありませんか。",
-        "黄色い四角は、画面のどこに置かれていますか。"
+        "《Unfinished》の黒い括弧は、赤い丸が重なるとどう見えるか。",
+        "『Cut』の u と『DUNE』の U の内側には、どれだけ白が残るか。"
       ]
     },
-    "representativeness_limit": "実画像9点で、平面作品と文字のデザインを見比べます。写真を含む雑誌や書籍の全体を網羅するものではありません。人物の仕事の紹介で、運動・様式とは区別します。",
+    "representativeness_limit": "図版は《Unfinished》の5点とロゴ4点。書籍、雑誌、音楽などは、出版社やレーベル、作家の記録にある図版を案内しています。",
     "artist_ids": [
       "hideki-nakajima"
+    ],
+    "related_articles": [
+      {
+        "slug": "typography-typesetting",
+        "title": "タイポグラフィと組版"
+      },
+      {
+        "slug": "silkscreen",
+        "title": "シルクスクリーン"
+      }
     ]
   },
   {

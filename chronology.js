@@ -296,7 +296,7 @@ const records = {
   "hideki-nakajima": {
     "sort_year": 1990,
     "basis": "紹介する活動・作品の時期。生年ではありません",
-    "source_period": "主な紹介対象：1990年代–2010年代（生没年1961–2022とは区別）",
+    "source_period": "1990–2021年の仕事（生没年 1961–2022）",
     "source_article": "entries/hideki-nakajima.html",
     "precision": "approximate-period",
     "catalog_rank": 65
