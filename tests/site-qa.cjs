@@ -43,7 +43,7 @@ for(const width of [320,390,1280]){
   }
   if(r.overflow||r.cards.some(x=>x.body<x.card*.6)||r.footer!=='invert(1)'||r.header!=='none')failures.push({slug,width,...r});
   if(['hideki-nakajima','vienna-secession','art-nouveau'].includes(slug)||(entries.find(e=>e.slug===slug).adopted_images?.length||entries.find(e=>e.slug===slug).reference_images?.length)){
-   for(const im of await page.locator('.collected-art img').all()){await im.scrollIntoViewIfNeeded();await im.evaluate(i=>i.decode());}
+   for(const im of await page.locator('.collected-art img').all()){await im.scrollIntoViewIfNeeded();await im.evaluate(async i=>{try{await i.decode()}catch(err){throw new Error('Image decode failed for '+i.currentSrc+' ('+i.src+'): '+err.message)}});}
    // naturalWidth on a srcset image is density-corrected; decode currentSrc without srcset to measure actual source pixels.
    const images=await page.locator('.collected-art img').evaluateAll(async xs=>Promise.all(xs.map(async i=>{const raw=new Image();raw.src=i.currentSrc;await raw.decode();return {ok:i.complete&&i.naturalWidth>0,src:i.getAttribute('src'),currentSrc:i.currentSrc,width:i.getBoundingClientRect().width,natural:raw.naturalWidth,densityCorrectedNatural:i.naturalWidth};})));
    fs.writeFileSync(`qa-artifacts/${slug}-images-${width}.json`,JSON.stringify(images,null,2));
@@ -137,6 +137,7 @@ for(const width of [320,390,1280]){
     await book.locator('button').click();
     assert.equal(await book.getAttribute('data-book'),String(step));
    }
+   console.log('Nakajima: 31 anchors, image comparison and book interaction passed at '+width+'px');
    const profile=page.locator('#article-artists .artist-record');assert.equal(await profile.count(),1);
    await profile.locator('summary').click();assert(await profile.getAttribute('open')!==null);
    assert((await profile.locator('summary').textContent()).includes('1961年生まれ／2022年没'));
@@ -151,8 +152,8 @@ for(const width of [320,390,1280]){
     });
     fs.writeFileSync(`qa-artifacts/nakajima-profile-${width}-${zoom}x.json`,JSON.stringify(geometry));
     await page.screenshot({path:`qa-artifacts/nakajima-profile-before-assert-${width}-${zoom}x.png`});
-    assert(geometry.scroll<=geometry.inner+1,'Nakajima expanded profile fits at layout zoom');
-    assert.equal(geometry.overflow.length,0,'Nakajima blocks fit');assert.equal(geometry.textOverflow.length,0,'Nakajima rendered text fits');
+    assert(geometry.scroll<=geometry.inner+1,'Nakajima expanded profile fits at layout zoom '+JSON.stringify(geometry.overflow.slice(0,4)));
+    assert.equal(geometry.overflow.length,0,'Nakajima blocks fit '+JSON.stringify(geometry.overflow.slice(0,4)));assert.equal(geometry.textOverflow.length,0,'Nakajima rendered text fits '+JSON.stringify(geometry.textOverflow.slice(0,4)));
     await page.locator('h1').evaluate(e=>e.scrollIntoView({block:'start',behavior:'instant'}));await page.screenshot({path:`qa-artifacts/nakajima-heading-${width}-${zoom}x.png`});
     await profile.evaluate(e=>e.scrollIntoView({block:'start',behavior:'instant'}));
     await page.screenshot({path:`qa-artifacts/nakajima-profile-${width}-${zoom}x.png`});
