@@ -1,7 +1,7 @@
 // Run in the normal supported Playwright CI environment, not a device-policy bypass.
-const { chromium }=require('playwright');const assert=require('node:assert/strict');const fs=require('node:fs');
+const {launchLocalBrowser}=require('./local-browser.cjs');const assert=require('node:assert/strict');const fs=require('node:fs');
 const articles=JSON.parse(fs.readFileSync('entries.json','utf8'));const catalogue=JSON.parse(fs.readFileSync('catalog.json','utf8'));const ordered=catalogue.map(c=>articles.find(e=>e.name===c.name));assert(ordered.every(Boolean));const first=ordered[0].slug,last=ordered.at(-1).slug;
-(async()=>{const browser=await chromium.launch({headless:true});try{
+(async()=>{const browser=await launchLocalBrowser({headless:true});try{
  for(const width of [320,390,1280]){
   const page=await browser.newPage({viewport:{width,height:900},hasTouch:true});
   await page.goto('http://127.0.0.1:8793/entries/art-deco.html');

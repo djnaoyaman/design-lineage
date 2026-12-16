@@ -1,8 +1,8 @@
 // Local CI origin only. Synthetic browser inputs; no external service or credentials.
-const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs');
+const {launchLocalBrowser}=require('./local-browser.cjs'),assert=require('node:assert/strict'),fs=require('node:fs');
 const base='http://127.0.0.1:8793',key='design-lineage:chapter-swipe-hint:v1';
 (async()=>{let browser;const results=[];fs.mkdirSync('qa-artifacts',{recursive:true});try{
- browser=await chromium.launch({headless:true});
+ browser=await launchLocalBrowser({headless:true});
  for(const width of [320,390,1280]){
   const context=await browser.newContext({viewport:{width,height:900},hasTouch:true});const page=await context.newPage();
   await page.goto(base+'/entries/art-deco.html');await page.evaluate(()=>document.fonts.ready);

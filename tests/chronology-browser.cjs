@@ -1,6 +1,6 @@
-const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs'),c=require('../chronology.js'),entries=JSON.parse(fs.readFileSync('entries.json'));
+const {launchLocalBrowser}=require('./local-browser.cjs'),assert=require('node:assert/strict'),fs=require('node:fs'),c=require('../chronology.js'),entries=JSON.parse(fs.readFileSync('entries.json'));
 const base='http://127.0.0.1:8793/',results=[];fs.mkdirSync('qa-artifacts',{recursive:true});
-(async()=>{const browser=await chromium.launch();try{
+(async()=>{const browser=await launchLocalBrowser();try{
 for(const width of [320,390,768,1280]){
 const p=await browser.newPage({viewport:{width,height:900}}),errors=[];p.on('pageerror',e=>errors.push(String(e)));
 await p.goto(base+'index.html#catalog');await p.waitForFunction(()=>document.querySelectorAll('#items article').length===90);

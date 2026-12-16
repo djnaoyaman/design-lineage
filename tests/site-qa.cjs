@@ -1,4 +1,4 @@
-const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),assert=require('assert');
+const {launchLocalBrowser}=require('./local-browser.cjs'),fs=require('fs'),path=require('path'),assert=require('assert');
 const entries=JSON.parse(fs.readFileSync('entries.json','utf8'));
 const registryData=JSON.parse(fs.readFileSync('artists.json','utf8'));
 const artistRegistry=[...registryData.artists,...(registryData.organizations||[])];
@@ -10,7 +10,7 @@ const pageDates=JSON.parse(fs.readFileSync('site-update.json','utf8'));assert.eq
 for(const e of entries){assert(catalog.some(c=>c.name===e.name),e.name);assert(fs.existsSync(`entries/${e.slug}.html`));for(const im of [...(e.adopted_images||[]),...(e.reference_images||[])])if(im.local_file)assert(fs.existsSync(im.local_file),im.local_file);}
 fs.mkdirSync('qa-artifacts',{recursive:true});
 let browser;
-(async()=>{browser=await chromium.launch({headless:true});const results=[],failures=[];
+(async()=>{browser=await launchLocalBrowser({headless:true});const results=[],failures=[];
 for(const width of [320,390,1280]){
  const page=await browser.newPage({viewport:{width,height:900},deviceScaleFactor:1});const errors=[];page.on('pageerror',e=>errors.push(String(e)));
  for(const slug of entries.map(e=>e.slug)){

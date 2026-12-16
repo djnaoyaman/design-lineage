@@ -1,5 +1,5 @@
-const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs');
-(async()=>{let browser;const results=[];fs.mkdirSync('qa-artifacts',{recursive:true});try{browser=await chromium.launch(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:undefined);
+const {launchLocalBrowser}=require('./local-browser.cjs'),assert=require('node:assert/strict'),fs=require('node:fs');
+(async()=>{let browser;const results=[];fs.mkdirSync('qa-artifacts',{recursive:true});try{browser=await launchLocalBrowser(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:undefined);
 for(const width of [320,390,768,1280]){const p=await browser.newPage({viewport:{width,height:900}});await p.goto('http://127.0.0.1:8793/index.html');await p.evaluate(()=>document.fonts.ready);
 await p.locator('.hero-bottom .round-link[href="#catalog"]').click();
 await p.waitForFunction(()=>location.hash==='#catalog'&&document.querySelectorAll('#items .entry > a[href^="entries/"]').length===90);
