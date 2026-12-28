@@ -1,0 +1,80 @@
+{
+  "version": "2.2.0",
+  "site_url": "https://djnaoyaman.github.io/design-lineage/",
+  "public_root": ".",
+  "source_mode": "generated",
+  "analytics_mode": "consent",
+  "loader": "mina-analytics.js",
+  "source": [
+    "entries.json",
+    "artists.json",
+    "catalog.json",
+    "entries/flat-design.html",
+    "src/mina-analytics.in.js",
+    "scripts/render-entries.py",
+    "scripts/mina_analytics.py"
+  ],
+  "authority": "Committed HTML is authoritative. The new-entry renderer refuses overwriting existing articles. Regenerate consent markup and loader only.",
+  "exclude": [],
+  "required_files": [
+    "index.html",
+    "sitemap.xml",
+    "404.html",
+    "robots.txt",
+    "mina-analytics.js",
+    "entries/flat-design.html",
+    "entries/bauhaus.html",
+    "compare.html",
+    "artists.json",
+    "catalog.json",
+    "assets/design-lineage-logo-10-360.webp"
+  ],
+  "required_repo_files": [
+    "entries.json",
+    "artists.json",
+    "catalog.json",
+    "entries/flat-design.html",
+    "src/mina-analytics.in.js",
+    "scripts/render-entries.py",
+    "scripts/mina_analytics.py",
+    ".github/workflows/mina-analytics.yml",
+    ".github/workflows/omochi-pop-qa.yml",
+    ".github/workflows/site-qa.yml"
+  ],
+  "live_samples": [
+    "mina-analytics.js",
+    "robots.txt",
+    "entries/flat-design.html",
+    "entries/bauhaus.html",
+    "compare.html",
+    "artists.json",
+    "catalog.json",
+    "assets/design-lineage-logo-10-360.webp"
+  ],
+  "samples": [
+    "entries/flat-design.html",
+    "entries/bauhaus.html",
+    "compare.html"
+  ],
+  "control": [
+    "index.html",
+    "#query",
+    "バウハウス"
+  ],
+  "catalog": "entries.json",
+  "build_commands": [
+    [
+      "python3",
+      "scripts/mina_analytics.py"
+    ],
+    [
+      "python3",
+      "scripts/mina_analytics.py",
+      "--check"
+    ],
+    [
+      "python3",
+      "tests/mina-render.py"
+    ]
+  ]
+}
