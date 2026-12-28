@@ -3,22 +3,12 @@
   'use strict';
   if (window.__lineageEventsBound) return;
   window.__lineageEventsBound = true;
-  const id = 'G-3HF3LB4BMR';
-  const names = new Set(['select_content','select_filter','compare_content','share']);
-  const fields = new Set(['content_type','item_id','content_id','comparison_content_id','item_count','filter_name','filter_value','method']);
   window.trackLineageEvent = (name, params = {}) => {
-    if (location.hostname !== 'djnaoyaman.github.io' || !names.has(name) || window['ga-disable-' + id] || typeof window.gtag !== 'function') return;
-    try {
-      const path = /^\/design-lineage\/(?:[a-z0-9-]+\.html|entries\/[a-z0-9-]+\.html)?$/.test(location.pathname) ? location.pathname : '/design-lineage/';
-      const safe = {send_to:id, transport_type:'beacon', page_location:'https://djnaoyaman.github.io' + path, page_referrer:''};
-      for (const [key, value] of Object.entries(params)) {
-        if (fields.has(key) && ((typeof value === 'string' && value.length <= 100) || (typeof value === 'number' && Number.isFinite(value)))) safe[key] = value;
-      }
-      window.gtag('event', name, safe);
-    } catch { /* Analytics must never interrupt navigation or comparison. */ }
+    try { window.minaTrack?.(name, params); }
+    catch { /* Analytics must never interrupt navigation or comparison. */ }
   };
   document.addEventListener('click', event => {
-    if (event.defaultPrevented) return;
+    if (!event.isTrusted || event.defaultPrevented) return;
     const link = event.target.closest?.('a[href]');
     if (!link || link.hasAttribute('download')) return;
     try {

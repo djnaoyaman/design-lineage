@@ -1,7 +1,10 @@
 {
-  "measurement_id": "G-3HF3LB4BMR",
+  "measurement_id": "G-H8FLV1B8H1",
+  "container_id": "GTM-5C8NB8QH",
+  "site_id": "design_lineage",
+  "site_category": "art_design",
   "enabled": true,
-  "reason": "公開ページはこのサイト専用のGA4ウェブストリームを使用します。",
-  "google_receipt_test": "実施しない（既存指示）",
-  "outbound_analytics": "Googleタグによるページ表示と、公開カタログの選択・分類・比較・共有成功を計測します。"
+  "reason": "MINA共通計測。公開正規パスと同意後の操作のみ。",
+  "google_receipt_test": "本番テスト送信はしない。一般読者の実受信を管理画面で確認する。",
+  "outbound_analytics": "同意後1表示1PVと、公開カタログの選択・分類・比較・共有成功。検索文字・入力・広告データを送らない。"
 }

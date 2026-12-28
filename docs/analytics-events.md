@@ -1,16 +1,12 @@
-# GA4 イベント定義
-
-測定ID `G-3HF3LB4BMR`。2026-11-23追加。Googleタグは既存の1つを使用する。
-
-| イベント | 発火条件 | パラメータ |
+# MINA 共通GA4
+2026-12-28。G-H8FLV1B8H1 / GTM-5C8NB8QH。site_id=design_lineage、site_category=art_design、content_group=design_reference。
+公開サイトマップの正規URLだけを許可し、明示同意後だけ1表示1 page_view。旧拒否設定は保持し、旧タグと旧送信は除去。広告利用なし。制作・自動検証・ネットワーク遮断環境・同意前・拒否・404は送信しない。
+| イベント | 条件 | 許可パラメータ |
 |---|---|---|
-| select_content | 共通共有スクリプトを持つページから記事リンクを選択。同じ記事内のアンカー移動は除外 | content_type=design_entry, item_id=公開記事slug |
-| select_filter | トップのカテゴリー・地域・分野・時代の選択肢を変更。検索文字入力・初回描画は除外 | filter_name, filter_value=サイトの既定選択肢 |
-| compare_content | 比較ページで選択を変更し異なる2項目を表示、またはクレーの2作品の比較ダイアログを実際に開く | content_type, content_id, comparison_content_id, item_count=2 |
-| share | 公開ページURLのクリップボード書き込み成功 | method=copy_link, content_type=design_page |
+| select_content | 公開記事リンクの選択 | content_type=design_entry, item_id=公開slug |
+| select_filter | 既定分類の変更 | filter_name, filter_value（固定公開カタログの値のみ） |
+| compare_content | 異なる2記事の比較またはクレーの2作品比較ダイアログを実際に開く | content_type, compared_content_id, comparison_content_id, item_count=2 |
+| share | 公開URLのコピー成功 | method=copy_link, content_type=design_page |
 
-比較ページの初期例表示、同一項目の比較、コピー失敗は成果に数えない。記事名・作者名などは公開カタログIDで表す。検索語、URLクエリ、コピーした文字列、利用者の自由入力は送らない。新しいイベントは送信先を本ストリームへ固定し、ga-disableを尊重する。仮想page_viewや外部リンクイベントは追加しない。Selected Worksの内容・操作・配置は変更しない。
-
-本番ホストだけで送信する。分類と比較は利用者による選択変更を対象にし、同じ値・同じ組み合わせの再通知を除く。共通スクリプトを二度読み込んでもリスナーは重複登録しない。送信失敗がページ操作を妨げないようにする。
-
-サイト側実装とGA4管理画面の登録・受信確認は別工程。通常のイベントは送信後に収集される。イベントスコープのカスタムディメンション候補は content_type、item_id、content_id、comparison_content_id、filter_name、filter_value。比較の組合せ文字列は送らない。
+個人情報、検索語、自由入力、コピー文字列、URLクエリ、フラグメント、参照元を送らない。操作は計測失敗時も維持し、同じ表示で二重PVを発行しない。
+追記事・通常更新でサイトマップを更新した後、`python scripts/mina_analytics.py` と `python scripts/mina_analytics.py --check` を実行する。生成元 `scripts/render-entries.py` は共通関数を使う。許可リストへの追加前は送信対象外。既存のサイトQAと隔離計測検証を通す。公開確認と一般読者実受信は別工程。
