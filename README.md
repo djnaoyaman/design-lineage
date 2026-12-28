@@ -41,3 +41,7 @@ Bauhausの実画像3点は、学校の展覧会案内1点と1923年教員版画�
 `node tests/chapter-navigation-unit.cjs` と `python tests/chapter-navigation-static.py` が論理・静的検査です。`tests/chapter-navigation-browser.cjs` は通常の Playwright 環境とポート8793のサイトサーバーで別途実行します。単体検査だけでは実機操作の合格とはしません。
 
 記事レンダラーのCLIは `--site` の図録順と `--entries` の記事一覧から前後リンクを生成します。Pythonから `render` を直接呼ぶ場合は `scripts/chapter-navigation.py` の `navigation(site, slug, articles)` が返すHTMLを第4引数へ渡してください。別サイトの配列やテンプレートの前後リンクを流用しないでください。
+
+## MINA 共通計測
+
+公開正規URLの明示同意後だけ共通GTMを一度読み込みます。検索入力・コピー文字列・個人情報・広告データは計測しません。編集・検証ブラウザは本番通信を常に遮断します。サイトマップと公開版を更新後、`python scripts/mina_analytics.py` で公開HTMLと固定許可リストを同期し、`python scripts/mina_analytics.py --check` で確認します。既存記事のレンダラーも同じ付加処理を利用します。旧編集ブランチを取り込む場合も共通計測を維持し、旧タグを戻さないでください。

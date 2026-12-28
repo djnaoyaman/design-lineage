@@ -1,0 +1,5 @@
+.mina-consent:empty{display:none}
+.mina-consent{padding:12px max(18px,env(safe-area-inset-left)) 22px;color:inherit;font-size:12px;overflow-wrap:anywhere}
+.mina-choice{font:inherit;border:1px solid currentColor;border-radius:3px;padding:8px 12px;min-height:40px;cursor:pointer;background:transparent;color:inherit;white-space:normal}
+.mina-choice:disabled{opacity:.5;cursor:default}
+.mina-details:not([hidden]){display:block;max-width:38em;padding:10px;border:1px solid currentColor;margin-top:6px;line-height:1.6}

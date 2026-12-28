@@ -1,0 +1,22 @@
+name: MINA analytics QA
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  analytics:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python scripts/mina_analytics.py --check
+      - run: python tests/mina-render.py
+      - run: node tests/mina-tag.cjs
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/mina-browser.cjs
